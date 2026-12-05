@@ -1,1702 +1,761 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kudos - one page website">
-  <title>Kuddos</title>
-
-  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-  <link rel="apple-touch-icon" sizes="152x152" href="images/apple-touch-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="images/apple-touch-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="images/apple-touch-icon-76x76.png">
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link href="css/style.css" rel="stylesheet">
-  <link href="css/responsive.css" rel="stylesheet">
-
-  <style>
-    :root {
-      --kudos-dark: #0f1e20;
-      --kudos-green: #4c8861;
-      --kudos-blue: #49acd9;
-      --kudos-text: #2e3b3d;
-      --kudos-mint: #e8fbea;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Poppins", sans-serif;
-      color: var(--kudos-text);
-      background-color: #fff;
-    }
-
-    .kudos-header {
-      position: sticky;
-      top: 0;
-      z-index: 1200;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid #edf2f2;
-    }
-
-    .kudos-nav {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 18px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-    }
-
-    .kudos-logo {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      font-size: 34px;
-      line-height: 1;
-      color: var(--kudos-dark);
-      font-weight: 400;
-      letter-spacing: 0.2px;
-    }
-
-    .kudos-logo a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .kudos-logo-img {
-      display: block;
-      height: 46px;
-      width: auto;
-    }
-
-    .kudos-menu {
-      list-style: none;
-      display: flex;
-      align-items: center;
-      gap: 34px;
-      margin: 0;
-      padding: 0;
-    }
-
-    .kudos-menu a {
-      color: var(--kudos-dark);
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 500;
-    }
-
-    .kudos-menu a:hover {
-      color: var(--kudos-green);
-    }
-
-    .kudos-download-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 0;
-      background: var(--kudos-dark);
-      color: #fff;
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 600;
-      padding: 11px 24px;
-      border-radius: 999px;
-      transition: transform 0.2s ease, opacity 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .kudos-download-btn:hover {
-      color: #fff;
-      opacity: 0.95;
-      transform: translateY(-1px);
-    }
-
-    .kudos-hero {
-      position: relative;
-      overflow: hidden;
-      padding: 42px 0 46px;
-      min-height: calc(100vh - 82px);
-      display: flex;
-      align-items: center;
-    }
-
-    .kudos-hero::after {
-      content: "";
-      position: absolute;
-      right: -120px;
-      bottom: -100px;
-      width: 58%;
-      height: 84%;
-      border-radius: 40px;
-      background:
-        radial-gradient(circle at 22% 30%, rgba(150, 255, 205, 0.45), transparent 42%),
-        linear-gradient(120deg, #f7fff7 0%, #dcffe2 100%);
-      z-index: 0;
-    }
-
-    .kudos-hero-wrap {
-      position: relative;
-      z-index: 1;
-      max-width: 1240px;
-      margin: 0 auto;
-      width: 100%;
-      padding: 0 24px;
-      display: grid;
-      grid-template-columns: 1.02fr 1fr;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .kudos-eyebrow {
-      margin: 0 0 16px;
-      font-size: 13px;
-      font-weight: 600;
-      color: #708183;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .kudos-hero-title {
-      font-family: "DM Serif Display", serif;
-      color: var(--kudos-dark);
-      margin: 0;
-      font-size: clamp(52px, 7vw, 88px);
-      line-height: 0.95;
-      letter-spacing: -0.6px;
-    }
-
-    .kudos-hero-title .is-italic {
-      font-style: italic;
-      color: var(--kudos-green);
-    }
-
-    .kudos-hero-title .is-blue {
-      color: var(--kudos-blue);
-    }
-
-    .kudos-hero-subtitle {
-      margin: 28px 0 0;
-      max-width: 560px;
-      font-size: 31px;
-      line-height: 1.45;
-      color: #324447;
-      font-family: "Poppins", sans-serif;
-    }
-
-    .kudos-store-row {
-      margin-top: 38px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      align-items: center;
-    }
-
-    .kudos-store {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 58px;
-      padding: 0 20px;
-      border-radius: 999px;
-      border: 1px solid #000;
-      background: #000;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .kudos-store:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(15, 30, 32, 0.11);
-    }
-
-    .kudos-store img {
-      height: 31px;
-      width: auto;
-      display: block;
-    }
-
-    .kudos-hero-image img {
-      width: 100%;
-      height: auto;
-      display: block;
-      max-width: 760px;
-      margin-left: auto;
-      filter: drop-shadow(0 24px 48px rgba(29, 75, 57, 0.2));
-    }
-
-    .kudos-progress-section {
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 50% -15%, rgba(90, 186, 150, 0.32), rgba(15, 39, 35, 0) 60%),
-        linear-gradient(180deg, #1f4e46 0%, #163c35 48%, #112f29 100%);
-      padding: 56px 24px 72px;
-      border-top: 1px solid #224d45;
-      border-bottom: 1px solid #173a33;
-    }
-
-    .kudos-progress-wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      text-align: center;
-      color: #f1f7f3;
-    }
-
-    .kudos-wizard {
-      margin: 0 auto 14px;
-      width: 140px;
-      max-width: 36vw;
-      height: auto;
-      display: block;
-      filter: drop-shadow(0 10px 26px rgba(5, 9, 9, 0.28));
-    }
-
-    .kudos-progress-title {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: #f7f3e8;
-      font-size: clamp(42px, 5.1vw, 68px);
-      line-height: 0.96;
-      letter-spacing: -0.5px;
-    }
-
-    .kudos-progress-title em {
-      color: #f0ce86;
-      font-style: italic;
-    }
-
-    .kudos-progress-copy {
-      margin: 18px auto 0;
-      max-width: 620px;
-      font-size: 24px;
-      line-height: 1.45;
-      color: rgba(236, 248, 242, 0.88);
-      font-weight: 400;
-    }
-
-    .kudos-stats {
-      margin-top: 38px;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .kudos-stat-card {
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 16px;
-      padding: 14px 12px;
-      min-height: 102px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-      backdrop-filter: blur(2px);
-    }
-
-    .kudos-stat-icon {
-      font-size: 23px;
-      line-height: 1;
-    }
-
-    .kudos-stat-title {
-      margin: 0;
-      font-size: 23px;
-      line-height: 1.2;
-      color: #ffffff;
-      font-weight: 600;
-    }
-
-    .kudos-stat-xp {
-      margin: 0;
-      font-size: 16px;
-      color: rgba(239, 245, 242, 0.9);
-      font-weight: 500;
-    }
-
-    .kudos-missions {
-      padding: 86px 24px 74px;
-      background: #fff;
-      border-top: 1px solid #f0f4f4;
-    }
-
-    .kudos-missions-wrap {
-      max-width: 1240px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    .kudos-missions-eyebrow {
-      margin: 0 0 12px;
-      font-size: 14px;
-      font-weight: 600;
-      color: #7d8f8f;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .kudos-missions-title {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: var(--kudos-dark);
-      font-size: clamp(44px, 5vw, 72px);
-      line-height: 0.98;
-      letter-spacing: -0.4px;
-    }
-
-    .kudos-missions-title em {
-      color: var(--kudos-green);
-      font-style: italic;
-    }
-
-    .kudos-missions-copy {
-      margin: 16px 0 28px;
-      max-width: 610px;
-      font-size: 22px;
-      line-height: 1.45;
-      color: #506365;
-    }
-
-    .kudos-missions-list {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      max-width: 680px;
-    }
-
-    .kudos-missions-list li {
-      display: grid;
-      grid-template-columns: 36px 1fr;
-      gap: 14px;
-      align-items: start;
-      padding: 14px 0;
-      border-top: 1px solid #edf2f2;
-    }
-
-    .kudos-missions-list li:last-child {
-      border-bottom: 1px solid #edf2f2;
-    }
-
-    .kudos-missions-step {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: #ebf7ef;
-      border: 1px solid #d9ede1;
-      color: #628f75;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      font-weight: 600;
-      margin-top: 1px;
-    }
-
-    .kudos-missions-list h3 {
-      margin: 0 0 4px;
-      font-family: "DM Serif Display", serif;
-      color: #182e31;
-      font-size: 31px;
-      line-height: 1.1;
-    }
-
-    .kudos-missions-list p {
-      margin: 0;
-      color: #5e6f72;
-      font-size: 18px;
-      line-height: 1.42;
-    }
-
-    .kudos-missions-image img {
-      width: 100%;
-      height: auto;
-      display: block;
-      max-width: 680px;
-      margin-left: auto;
-    }
-
-    .kudos-toolkit {
-      position: relative;
-      overflow: hidden;
-      padding: 86px 24px 78px;
-      border-top: 1px solid #17332f;
-      border-bottom: 1px solid #122924;
-      background:
-        radial-gradient(circle at 40% 63%, rgba(158, 255, 188, 0.18), rgba(158, 255, 188, 0) 36%),
-        radial-gradient(circle at 10% 88%, rgba(117, 255, 169, 0.12), rgba(117, 255, 169, 0) 34%),
-        linear-gradient(180deg, #162f2b 0%, #0f221f 100%);
-    }
-
-    .kudos-toolkit-wrap {
-      position: relative;
-      z-index: 1;
-      max-width: 1240px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1.05fr;
-      gap: 30px;
-      align-items: center;
-    }
-
-    .kudos-toolkit-eyebrow {
-      margin: 0 0 12px;
-      font-size: 14px;
-      font-weight: 600;
-      color: rgba(156, 201, 182, 0.78);
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-    }
-
-    .kudos-toolkit-title {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: #f1f8f2;
-      font-size: clamp(36px, 4.2vw, 56px);
-      line-height: 0.98;
-      letter-spacing: -0.4px;
-    }
-
-    .kudos-toolkit-title em {
-      color: #7ab08f;
-      font-style: italic;
-    }
-
-    .kudos-toolkit-copy {
-      margin: 16px 0 0;
-      max-width: 560px;
-      color: rgba(212, 228, 220, 0.86);
-      font-size: 18px;
-      line-height: 1.45;
-    }
-
-    .kudos-toolkit-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .kudos-toolkit-card {
-      background: rgba(255, 255, 255, 0.045);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      border-radius: 18px;
-      padding: 13px 12px 10px;
-      min-height: 108px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);
-    }
-
-    .kudos-toolkit-icon {
-      font-size: 16px;
-      line-height: 1;
-      margin-bottom: 6px;
-      display: inline-block;
-    }
-
-    .kudos-toolkit-card h3 {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: #f7fbf8;
-      font-size: 24px;
-      line-height: 1.06;
-    }
-
-    .kudos-toolkit-card p {
-      margin: 4px 0 0;
-      color: rgba(202, 222, 211, 0.82);
-      font-size: 14px;
-      line-height: 1.35;
-    }
-
-    .kudos-toolkit-tag {
-      margin-top: 9px;
-      align-self: flex-start;
-      background: rgba(122, 176, 143, 0.13);
-      border: 1px solid rgba(122, 176, 143, 0.2);
-      color: rgba(172, 223, 192, 0.82);
-      font-size: 11px;
-      line-height: 1;
-      border-radius: 999px;
-      padding: 5px 8px;
-    }
-
-    .kudos-toolkit-card.more-card {
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .kudos-toolkit-card.more-card h3 {
-      font-size: 34px;
-      line-height: 1;
-    }
-
-    .kudos-community {
-      padding: 82px 24px 76px;
-      background: #f4fbf7;
-      border-top: 1px solid #e4f0ea;
-    }
-
-    .kudos-community-wrap {
-      max-width: 1240px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 34px;
-      align-items: center;
-    }
-
-    .kudos-community-visual {
-      padding: 20px;
-      border-radius: 22px;
-      background: rgba(255, 255, 255, 0.66);
-      border: 1px solid #e4f0ea;
-    }
-
-    .kudos-community-visual img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 16px;
-    }
-
-    .kudos-community-eyebrow {
-      margin: 0 0 10px;
-      font-size: 13px;
-      font-weight: 600;
-      color: #5f8f78;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-    }
-
-    .kudos-community-title {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: #13272a;
-      font-size: clamp(34px, 4vw, 52px);
-      line-height: 0.97;
-      letter-spacing: -0.3px;
-    }
-
-    .kudos-community-title em {
-      color: #5f9c7b;
-      font-style: italic;
-    }
-
-    .kudos-community-copy {
-      margin: 14px 0 22px;
-      max-width: 560px;
-      color: #4f6769;
-      font-size: 16px;
-      line-height: 1.4;
-    }
-
-    .kudos-community-list {
-      display: grid;
-      gap: 10px;
-    }
-
-    .kudos-community-item {
-      background: #fff;
-      border: 1px solid #e5f0ea;
-      border-radius: 14px;
-      padding: 10px 12px;
-      display: grid;
-      grid-template-columns: 36px 1fr;
-      gap: 10px;
-      align-items: center;
-    }
-
-    .kudos-community-icon {
-      width: 30px;
-      height: 30px;
-      border-radius: 9px;
-      background: #eef7f2;
-      border: 1px solid #e1eee8;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 15px;
-      line-height: 1;
-    }
-
-    .kudos-community-item h3 {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: #15282b;
-      font-size: 24px;
-      line-height: 1.05;
-    }
-
-    .kudos-community-item p {
-      margin: 3px 0 0;
-      color: #63777a;
-      font-size: 13px;
-      line-height: 1.3;
-    }
-
-    .kudos-faq {
-      padding: 78px 24px 84px;
-      background: #ffffff;
-      border-top: 1px solid #edf3f1;
-    }
-
-    .kudos-faq-wrap {
-      max-width: 1240px;
-      margin: 0 auto;
-    }
-
-    .kudos-faq-head {
-      text-align: center;
-      margin-bottom: 38px;
-    }
-
-    .kudos-faq-head h2 {
-      margin: 0;
-      font-family: "DM Serif Display", serif;
-      color: #102125;
-      font-size: clamp(38px, 4.2vw, 60px);
-      line-height: 1;
-      letter-spacing: -0.35px;
-    }
-
-    .kudos-faq-head p {
-      margin: 10px 0 0;
-      color: #697d80;
-      font-size: 16px;
-      line-height: 1.3;
-    }
-
-    .kudos-faq-list {
-      border-top: 1px solid #e8eeec;
-    }
-
-    .kudos-faq-item {
-      border-bottom: 1px solid #e8eeec;
-    }
-
-    .kudos-faq-question {
-      width: 100%;
-      border: 0;
-      background: transparent;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      text-align: left;
-      padding: 20px 10px 20px 14px;
-    }
-
-    .kudos-faq-q-text {
-      font-family: "DM Serif Display", serif;
-      color: #0f1f23;
-      font-size: 34px;
-      line-height: 1.1;
-    }
-
-    .kudos-faq-toggle {
-      flex-shrink: 0;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid #ebf0ee;
-      background: #f8fbfa;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #8f9d9e;
-      font-size: 30px;
-      line-height: 1;
-      transition: all 0.2s ease;
-    }
-
-    .kudos-faq-question[aria-expanded="true"] .kudos-faq-toggle {
-      background: #132a26;
-      border-color: #132a26;
-      color: #fff;
-      font-size: 25px;
-    }
-
-    .kudos-faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      opacity: 0;
-      transition: max-height 0.3s ease, opacity 0.2s ease, padding 0.3s ease;
-      padding: 0 84px 0 14px;
-    }
-
-    .kudos-faq-item.is-open .kudos-faq-answer {
-      opacity: 1;
-      padding: 0 84px 20px 14px;
-    }
-
-    .kudos-faq-answer p {
-      margin: 0;
-      color: #63777a;
-      font-size: 14px;
-      line-height: 1.6;
-      max-width: 840px;
-    }
-
-    .kudos-footer {
-      padding: 56px 24px 26px;
-      background: #231f20;
-    }
-
-    .kudos-footer-wrap {
-      max-width: 1240px;
-      margin: 0 auto;
-    }
-
-    .kudos-footer-main {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr 1fr;
-      gap: 28px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .kudos-footer-logo {
-      width: 210px;
-      max-width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .kudos-footer-sub {
-      margin: 14px 0 0;
-      max-width: 340px;
-      color: rgba(236, 242, 240, 0.72);
-      font-size: 13px;
-      line-height: 1.5;
-    }
-
-    .kudos-footer-title {
-      margin: 0 0 8px;
-      color: #fff;
-      font-size: 13px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-
-    .kudos-footer-contact a {
-      color: rgba(236, 242, 240, 0.92);
-      text-decoration: none;
-      font-size: 17px;
-      font-weight: 500;
-    }
-
-    .kudos-footer-contact a:hover {
-      color: #fff;
-      text-decoration: underline;
-    }
-
-    .kudos-footer-download .kudos-store-row {
-      margin-top: 10px;
-      gap: 10px;
-    }
-
-    .kudos-footer-download .kudos-store {
-      min-height: 48px;
-      padding: 0 14px;
-    }
-
-    .kudos-footer-download .kudos-store img {
-      height: 25px;
-    }
-
-    .kudos-footer-bottom {
-      padding-top: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .kudos-footer-legal {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      color: rgba(236, 242, 240, 0.76);
-      font-size: 13px;
-      flex-wrap: wrap;
-    }
-
-    .kudos-footer-legal a {
-      color: rgba(236, 242, 240, 0.88);
-      text-decoration: none;
-      font-size: 13px;
-    }
-
-    .kudos-footer-legal a:hover {
-      color: #fff;
-      text-decoration: underline;
-    }
-
-    .kudos-footer-social {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .kudos-footer-social a {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: rgba(236, 242, 240, 0.9);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-
-    .kudos-footer-social a:hover {
-      color: #fff;
-      border-color: rgba(255, 255, 255, 0.34);
-      transform: translateY(-1px);
-    }
-
-    .kudos-placeholder {
-      min-height: 85vh;
-      display: flex;
-      align-items: center;
-      padding: 80px 24px;
-      border-top: 1px solid #f0f4f4;
-      background: #fff;
-    }
-
-    .kudos-placeholder:nth-of-type(even) {
-      background: #fbfdfc;
-    }
-
-    .kudos-placeholder-content {
-      max-width: 1240px;
-      margin: 0 auto;
-      width: 100%;
-    }
-
-    .kudos-placeholder h2 {
-      font-family: "DM Serif Display", serif;
-      color: var(--kudos-dark);
-      margin: 0 0 12px;
-      font-size: clamp(38px, 5vw, 56px);
-      line-height: 1;
-    }
-
-    .kudos-placeholder p {
-      margin: 0;
-      color: #576d70;
-      font-size: 20px;
-    }
-
-    @media (max-width: 991px) {
-      .kudos-nav {
-        padding: 14px 18px;
-        gap: 12px;
-      }
-
-      .kudos-menu {
-        gap: 18px;
-      }
-
-      .kudos-download-btn {
-        padding: 10px 18px;
-        font-size: 14px;
-      }
-
-      .kudos-hero {
-        min-height: auto;
-        padding: 36px 0 48px;
-      }
-
-      .kudos-hero::after {
-        width: 96%;
-        right: -30%;
-        bottom: -18%;
-      }
-
-      .kudos-hero-wrap {
-        grid-template-columns: 1fr;
-        gap: 22px;
-      }
-
-      .kudos-hero-subtitle {
-        max-width: 100%;
-        font-size: 25px;
-      }
-
-      .kudos-hero-image img {
-        margin: 0 auto;
-      }
-
-      .kudos-progress-copy {
-        font-size: 21px;
-      }
-
-      .kudos-stats {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .kudos-missions-wrap {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      .kudos-missions-copy {
-        font-size: 20px;
-      }
-
-      .kudos-missions-image img {
-        margin: 0 auto;
-      }
-
-      .kudos-toolkit-wrap {
-        grid-template-columns: 1fr;
-      }
-
-      .kudos-toolkit-copy {
-        font-size: 17px;
-      }
-
-      .kudos-toolkit-grid {
-        margin-top: 8px;
-      }
-
-      .kudos-community-wrap {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      .kudos-footer-main {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .kudos-faq-head h2 {
-        font-size: clamp(34px, 6vw, 48px);
-      }
-
-      .kudos-faq-q-text {
-        font-size: 29px;
-      }
-    }
-
-    @media (max-width: 767px) {
-      .kudos-logo {
-        font-size: 30px;
-      }
-
-      .kudos-logo-img {
-        height: 38px;
-      }
-
-      .kudos-nav {
-        flex-wrap: wrap;
-      }
-
-      .kudos-menu {
-        width: 100%;
-        justify-content: flex-start;
-        order: 3;
-        margin-top: 4px;
-      }
-
-      .kudos-download-btn {
-        margin-left: auto;
-      }
-
-      .kudos-hero-title {
-        font-size: clamp(43px, 14vw, 66px);
-      }
-
-      .kudos-hero-subtitle {
-        font-size: 21px;
-        margin-top: 22px;
-      }
-
-      .kudos-store-row {
-        margin-top: 26px;
-        gap: 12px;
-      }
-
-      .kudos-store {
-        min-height: 52px;
-        padding: 0 16px;
-      }
-
-      .kudos-progress-section {
-        padding: 44px 16px 52px;
-      }
-
-      .kudos-wizard {
-        width: 104px;
-        margin-bottom: 10px;
-      }
-
-      .kudos-progress-title {
-        font-size: clamp(34px, 11vw, 46px);
-      }
-
-      .kudos-progress-copy {
-        font-size: 16px;
-        margin-top: 14px;
-      }
-
-      .kudos-stats {
-        margin-top: 26px;
-        grid-template-columns: 1fr;
-      }
-
-      .kudos-stat-card {
-        min-height: 88px;
-      }
-
-      .kudos-missions {
-        padding: 58px 16px 44px;
-      }
-
-      .kudos-missions-title {
-        font-size: clamp(34px, 10.5vw, 48px);
-      }
-
-      .kudos-missions-copy {
-        font-size: 17px;
-        margin-bottom: 20px;
-      }
-
-      .kudos-missions-list li {
-        grid-template-columns: 30px 1fr;
-        gap: 10px;
-        padding: 12px 0;
-      }
-
-      .kudos-missions-step {
-        width: 24px;
-        height: 24px;
-        font-size: 12px;
-      }
-
-      .kudos-missions-list h3 {
-        font-size: 24px;
-      }
-
-      .kudos-missions-list p {
-        font-size: 15px;
-      }
-
-      .kudos-toolkit {
-        padding: 58px 16px 52px;
-      }
-
-      .kudos-toolkit-title {
-        font-size: clamp(30px, 10vw, 42px);
-      }
-
-      .kudos-toolkit-copy {
-        font-size: 15px;
-      }
-
-      .kudos-toolkit-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .kudos-toolkit-card {
-        min-height: 108px;
-      }
-
-      .kudos-toolkit-card h3 {
-        font-size: 21px;
-      }
-
-      .kudos-toolkit-card p {
-        font-size: 13px;
-      }
-
-      .kudos-toolkit-card.more-card h3 {
-        font-size: 28px;
-      }
-
-      .kudos-community {
-        padding: 56px 16px 50px;
-      }
-
-      .kudos-community-title {
-        font-size: clamp(30px, 9.5vw, 42px);
-      }
-
-      .kudos-community-copy {
-        font-size: 14px;
-        margin-bottom: 16px;
-      }
-
-      .kudos-community-item {
-        grid-template-columns: 32px 1fr;
-        gap: 8px;
-        padding: 9px 10px;
-      }
-
-      .kudos-community-icon {
-        width: 26px;
-        height: 26px;
-        font-size: 13px;
-      }
-
-      .kudos-community-item h3 {
-        font-size: 20px;
-      }
-
-      .kudos-community-item p {
-        font-size: 12px;
-      }
-
-      .kudos-faq {
-        padding: 54px 16px 58px;
-      }
-
-      .kudos-faq-head {
-        margin-bottom: 24px;
-      }
-
-      .kudos-faq-head h2 {
-        font-size: clamp(30px, 9vw, 40px);
-      }
-
-      .kudos-faq-head p {
-        font-size: 13px;
-      }
-
-      .kudos-faq-question {
-        padding: 14px 0 14px 4px;
-      }
-
-      .kudos-faq-q-text {
-        font-size: 23px;
-      }
-
-      .kudos-faq-toggle {
-        width: 34px;
-        height: 34px;
-        font-size: 24px;
-      }
-
-      .kudos-faq-question[aria-expanded="true"] .kudos-faq-toggle {
-        font-size: 20px;
-      }
-
-      .kudos-faq-answer {
-        padding: 0 44px 0 4px;
-      }
-
-      .kudos-faq-item.is-open .kudos-faq-answer {
-        padding: 0 44px 14px 4px;
-      }
-
-      .kudos-faq-answer p {
-        font-size: 13px;
-      }
-
-      .kudos-footer {
-        padding: 42px 16px 22px;
-      }
-
-      .kudos-footer-main {
-        grid-template-columns: 1fr;
-        gap: 18px;
-        padding-bottom: 18px;
-      }
-
-      .kudos-footer-logo {
-        width: 170px;
-      }
-
-      .kudos-footer-contact a {
-        font-size: 15px;
-      }
-
-      .kudos-footer-bottom {
-        padding-top: 14px;
-      }
-
-      .kudos-footer-legal {
-        font-size: 12px;
-        gap: 10px;
-      }
-
-      .kudos-footer-legal a {
-        font-size: 12px;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <div id="page" class="page">
-    <header class="kudos-header">
-      <div class="kudos-nav">
-        <h1 class="kudos-logo">
-          <a href="/" aria-label="Kuddos home">
-            <img src="images/splash_logo_n.png" alt="Kuddos logo" class="kudos-logo-img">
-          </a>
-        </h1>
-        <nav aria-label="Main navigation">
-          <ul class="kudos-menu">
-            <li><a href="/#missions">Missions</a></li>
-            <li><a href="/#toolkit">Toolkit</a></li>
-            <li><a href="/#community">Community</a></li>
-          </ul>
-        </nav>
-        <a href="https://apps.apple.com/us/app/actx/id6503298379" class="kudos-download-btn" target="_blank" rel="noopener">Download Free</a>
-      </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080d23" />
+    <meta
+      name="description"
+      content="Find your people. Make space for yourself. Kuddos brings support partners, calming games, focus tools, and small daily rituals into one magical self-care app."
+    />
+    <title>Kuddos — A little support. A little magic.</title>
+    <link rel="canonical" href="https://kuddos.me/" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Kuddos — A little support. A little magic."
+    />
+    <meta
+      property="og:description"
+      content="Support partners, calming games, and small daily rituals. A kinder little world for your mind."
+    />
+    <meta property="og:url" content="https://kuddos.me/" />
+    <meta
+      property="og:image"
+      content="https://kuddos.me/images/kuddos/02-chat.webp"
+    />
+    <link rel="icon" type="image/webp" href="images/kuddos/app-icon.webp" />
+    <link rel="apple-touch-icon" href="images/kuddos/app-icon.webp" />
+    <link
+      rel="preload"
+      href="fonts/kuddos/Alegreya.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/kuddos/AlegreyaSans-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/kuddos.css" />
+    <script src="js/kuddos.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="/" aria-label="Kuddos home"
+          ><img
+            src="images/kuddos/app-icon.webp"
+            width="40"
+            height="40"
+            alt=""
+          /><span>kuddos<span class="brand-dot">.</span></span></a
+        >
+        <button
+          class="menu-toggle"
+          aria-controls="nav-links"
+          aria-expanded="false"
+          type="button"
+        >
+          Menu <span aria-hidden="true">☰</span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#community">Find your people</a
+          ><a href="#toolkit">Find your calm</a
+          ><a href="#missions">Your journey</a><a href="#faq">FAQs</a>
+        </div>
+        <a class="button button-gold nav-download" href="#download"
+          >Get Kuddos <span aria-hidden="true">↗</span></a
+        >
+      </nav>
     </header>
-
-    <main>
-      <section class="kudos-hero" id="home">
-        <div class="kudos-hero-wrap">
-          <div class="kudos-hero-content">
-            <h2 class="kudos-hero-title">
-              Level up your
-              <span class="is-italic">mind</span>, one
-              day at a <span class="is-blue">time</span>.
-            </h2>
-            <p class="kudos-hero-subtitle">
-              Missions. Games. A community that gets it. Your journey to better
-              mental health starts here.
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <div class="motes" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="tiny-star" aria-hidden="true">✦</span> A LITTLE
+              SUPPORT. A LITTLE MAGIC.
             </p>
-            <div class="kudos-store-row">
-              <a href="#" class="kudos-store" aria-label="Download on the App Store">
-                <img src="images/appstore.png" alt="Download on the App Store">
-              </a>
-              <a href="https://play.google.com/store/apps/details?id=com.kuddos.app" class="kudos-store" aria-label="Get it on Google Play" target="_blank" rel="noopener">
-                <img src="images/googleplay.png" alt="Get it on Google Play">
-              </a>
+            <h1 id="hero-title">
+              A kinder little<br />
+              world for<br /><em>your mind.</em>
+            </h1>
+            <p class="hero-description">
+              Find people who get you. Take a breath. Celebrate the small wins.
+              Self-care feels a little lighter when you don’t do it alone.
+            </p>
+            <div class="store-links">
+              <a
+                class="store-link"
+                href="https://apps.apple.com/app/id6503298379"
+                target="_blank"
+                rel="noopener"
+                aria-label="Download Kuddos on the App Store"
+                ><img
+                  src="images/appstore.png"
+                  alt="Download on the App Store"
+                  width="150"
+                  height="45"
+              /></a>
+              <a
+                class="store-link"
+                href="https://play.google.com/store/apps/details?id=com.kuddos.app"
+                target="_blank"
+                rel="noopener"
+                aria-label="Get Kuddos on Google Play"
+                ><img
+                  src="images/googleplay.png"
+                  alt="Get it on Google Play"
+                  width="150"
+                  height="45"
+              /></a>
             </div>
-          </div>
-          <div class="kudos-hero-image">
-            <img src="images/hero1.png" alt="Kuddos app preview">
-          </div>
-        </div>
-      </section>
-
-      <section class="kudos-progress-section" id="earn-kudos">
-        <div class="kudos-progress-wrap">
-          <img src="images/wizardhappy.png" alt="Happy wizard mascot" class="kudos-wizard">
-          <h2 class="kudos-progress-title">
-            Earn kudos.<br>
-            <em>Level up your life.</em>
-          </h2>
-          <p class="kudos-progress-copy">
-            Complete missions, support your community, and watch your
-            mind - and your rank - grow stronger every day.
-          </p>
-          <div class="kudos-stats">
-            <article class="kudos-stat-card">
-              <div class="kudos-stat-icon" aria-hidden="true">🎯</div>
-              <p class="kudos-stat-title">Mission Complete</p>
-              <p class="kudos-stat-xp">+ XP</p>
-            </article>
-            <article class="kudos-stat-card">
-              <div class="kudos-stat-icon" aria-hidden="true">💚</div>
-              <p class="kudos-stat-title">Kudos Given</p>
-              <p class="kudos-stat-xp">+ XP</p>
-            </article>
-            <article class="kudos-stat-card">
-              <div class="kudos-stat-icon" aria-hidden="true">🔥</div>
-              <p class="kudos-stat-title">7-Day Streak</p>
-              <p class="kudos-stat-xp">+ XP</p>
-            </article>
-            <article class="kudos-stat-card">
-              <div class="kudos-stat-icon" aria-hidden="true">⭐</div>
-              <p class="kudos-stat-title">Level Up</p>
-              <p class="kudos-stat-xp">+ XP</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="kudos-missions" id="missions">
-        <div class="kudos-missions-wrap">
-          <div class="kudos-missions-content">
-            <p class="kudos-missions-eyebrow">How it works</p>
-            <h2 class="kudos-missions-title">
-              A mission that
-              <em>heals you.</em>
-            </h2>
-            <p class="kudos-missions-copy">
-              Pick a challenge, choose your timeline, and level up through a map
-              built around real therapeutic techniques.
+            <p class="hero-note">
+              Free to download <span aria-hidden="true">·</span> A little time,
+              just for you
             </p>
-            <ol class="kudos-missions-list">
+          </div>
+          <div class="hero-showcase" aria-label="A look inside the Kuddos app">
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+            <button
+              class="app-shot shot-back"
+              type="button"
+              data-preview="4"
+              aria-label="Enlarge the calming games app screenshot"
+            >
+              <img
+                src="images/kuddos/05-games.webp"
+                width="600"
+                height="1300"
+                alt="Calming mind games and tools, including Forest Walk and Calm Drawing"
+              />
+            </button>
+            <button
+              class="app-shot shot-middle"
+              type="button"
+              data-preview="0"
+              aria-label="Enlarge the support partners app screenshot"
+            >
+              <img
+                src="images/kuddos/01-support.webp"
+                width="600"
+                height="1300"
+                alt="Find mental support partners in Kuddos"
+                fetchpriority="high"
+              />
+            </button>
+            <button
+              class="app-shot shot-front"
+              type="button"
+              data-preview="1"
+              aria-label="Enlarge the chat and check-in app screenshot"
+            >
+              <img
+                src="images/kuddos/02-chat.webp"
+                width="600"
+                height="1300"
+                alt="Chat, check in and grow together in a cozy room with a fox companion"
+                fetchpriority="high"
+              />
+            </button>
+            <div class="floating-note">
+              <span aria-hidden="true">✧</span>
+              <div>
+                Small steps. Real connection.<small
+                  >A little better, together.</small
+                >
+              </div>
+            </div>
+            <span class="showcase-caption"
+              >YOUR EVERYDAY, WITH A LITTLE MORE MAGIC</span
+            >
+          </div>
+        </div>
+        <div class="hero-bottom shell">
+          <a href="#community">Step inside <span aria-hidden="true">↓</span></a
+          ><button type="button" class="motion-toggle" aria-pressed="false">
+            Pause animations <span aria-hidden="true">Ⅱ</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="promise-strip">
+        <div class="shell">
+          <span>Real people. Real support.</span
+          ><span class="strip-star" aria-hidden="true">✦</span
+          ><span>Small steps count.</span
+          ><span class="strip-star" aria-hidden="true">✦</span
+          ><span>A calmer corner of your day.</span>
+        </div>
+      </div>
+
+      <section
+        class="community section-light"
+        id="community"
+        aria-labelledby="community-title"
+      >
+        <div class="shell section-grid">
+          <div class="community-visual reveal">
+            <div class="community-image-wrap">
+              <img
+                src="images/kuddos/01-support.webp"
+                alt="Kuddos support partner discovery screen with people who share similar experiences"
+                width="600"
+                height="1300"
+                loading="lazy"
+              />
+            </div>
+            <div class="connection-note">
+              <span class="note-mark" aria-hidden="true">✦</span>
+              <p>
+                You don’t have to<br /><strong>figure it all out alone.</strong>
+              </p>
+            </div>
+            <span class="visual-footnote"
+              >A familiar feeling. A new connection.</span
+            >
+          </div>
+          <div class="section-copy reveal">
+            <p class="eyebrow">01 / FIND YOUR PEOPLE</p>
+            <h2 id="community-title">
+              Someone out there<br /><em>gets you.</em>
+            </h2>
+            <p>
+              Some days, being understood makes all the difference. Meet support
+              partners and join rooms with people navigating their own ups and
+              downs.
+            </p>
+            <div class="topic-tags" aria-label="Community topics">
+              <span>Anxiety</span><span>ADHD</span><span>Low mood</span
+              ><span>Stress</span><span>Everyday life</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-number">01</span>
+              <div>
+                <h3>Find your kind of people</h3>
+                <p>Connect through shared experiences, at your own pace.</p>
+              </div>
+            </div>
+            <div class="feature-row">
+              <span class="feature-number">02</span>
+              <div>
+                <h3>Show up for each other</h3>
+                <p>Chat, check in, and make room for the little wins.</p>
+              </div>
+            </div>
+            <div class="feature-row">
+              <span class="feature-number">03</span>
+              <div>
+                <h3>Build a little world together</h3>
+                <p>
+                  A cozy shared space, a companion, and a reason to come back.
+                </p>
+              </div>
+            </div>
+            <a class="text-link" href="#download"
+              >Find your people in Kuddos <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="toolkit section-dark"
+        id="toolkit"
+        aria-labelledby="toolkit-title"
+      >
+        <div class="shell">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">02 / A MOMENT FOR YOU</p>
+              <h2 id="toolkit-title">
+                Less noise.<br /><em>More little moments of calm.</em>
+              </h2>
+            </div>
+            <p>
+              A forest to wander. A page to fill.<br />A breath to come back
+              to.<br />Find a little ritual that feels like you.
+            </p>
+          </div>
+          <div
+            class="tool-filters"
+            role="group"
+            aria-label="Explore self-care tools"
+          >
+            <button
+              type="button"
+              class="is-active"
+              aria-pressed="true"
+              data-filter="all"
+            >
+              A little of everything</button
+            ><button type="button" aria-pressed="false" data-filter="calm">
+              Find calm</button
+            ><button type="button" aria-pressed="false" data-filter="focus">
+              Make space to focus</button
+            ><button type="button" aria-pressed="false" data-filter="reflect">
+              Rest & reflect
+            </button>
+          </div>
+          <div class="tool-grid" aria-live="polite">
+            <a class="tool-card" href="#download" data-category="calm"
+              ><div class="tool-art forest-art">
+                <img
+                  src="images/kuddos/forest-scene.webp"
+                  alt="An enchanted forest from the Kuddos walking game"
+                  width="640"
+                  height="640"
+                  loading="lazy"
+                /><span class="tool-label">TAKE A BREATHER</span>
+              </div>
+              <div class="tool-description">
+                <h3>Peace Walk <span aria-hidden="true">↗</span></h3>
+                <p>A real-world walk. A magical forest. One step at a time.</p>
+              </div></a
+            >
+            <a class="tool-card" href="#download" data-category="focus"
+              ><div class="tool-art cage-art">
+                <img
+                  src="images/kuddos/focus-cage.webp"
+                  alt="An ornate golden cage from Kuddos App Blocker"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                /><span class="tool-label">PROTECT YOUR ATTENTION</span>
+              </div>
+              <div class="tool-description">
+                <h3>App Blocker <span aria-hidden="true">↗</span></h3>
+                <p>
+                  Put distractions away and give your time back to yourself.
+                </p>
+              </div></a
+            >
+            <a class="tool-card" href="#download" data-category="reflect"
+              ><div class="tool-art journal-art">
+                <img
+                  src="images/kuddos/journal-book.webp"
+                  alt="The illustrated journal book from Kuddos"
+                  width="600"
+                  height="700"
+                  loading="lazy"
+                /><span class="tool-label">LET IT ALL OUT</span>
+              </div>
+              <div class="tool-description">
+                <h3>Your Journal <span aria-hidden="true">↗</span></h3>
+                <p>A quiet place for your thoughts. Every page is yours.</p>
+              </div></a
+            >
+            <a class="tool-card" href="#download" data-category="calm"
+              ><div class="tool-art breathing-art">
+                <img
+                  src="images/kuddos/breathing-orb.webp"
+                  alt="A glowing golden breathing orb from Kuddos"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                /><span class="tool-label">SLOW THINGS DOWN</span>
+              </div>
+              <div class="tool-description">
+                <h3>Guided Breathing <span aria-hidden="true">↗</span></h3>
+                <p>Follow a gentle rhythm. Make a little space in your day.</p>
+              </div></a
+            >
+            <a class="tool-card" href="#download" data-category="reflect" hidden
+              ><div class="tool-art candles-art">
+                <img
+                  src="images/kuddos/candles.webp"
+                  alt="A candlelit candelabra from Kuddos’ night-time game"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                /><span class="tool-label">WIND DOWN GENTLY</span>
+              </div>
+              <div class="tool-description">
+                <h3>Insomnia Candles <span aria-hidden="true">↗</span></h3>
+                <p>
+                  Slow breaths and a sleep story for your evening wind-down.
+                </p>
+              </div></a
+            >
+            <a class="tool-card" href="#download" data-category="focus" hidden
+              ><div class="tool-art compass-art">
+                <img
+                  src="images/kuddos/focus-compass.webp"
+                  alt="An antique gold focus compass from Kuddos"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                /><span class="tool-label">BETTER TOGETHER</span>
+              </div>
+              <div class="tool-description">
+                <h3>Focus Together <span aria-hidden="true">↗</span></h3>
+                <p>
+                  Set aside some time and keep each other company while you
+                  focus.
+                </p>
+              </div></a
+            >
+          </div>
+          <p class="tools-footnote">
+            Explore these and more calming games and tools inside Kuddos.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="journey section-light"
+        id="missions"
+        aria-labelledby="journey-title"
+      >
+        <div class="shell journey-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">03 / YOUR OWN LITTLE ADVENTURE</p>
+            <h2 id="journey-title">
+              Big feelings.<br /><em>Small, doable steps.</em>
+            </h2>
+            <p>
+              You don’t need to have a perfect day to make progress. Check in
+              with yourself, try a daily task, and find a little joy along the
+              way.
+            </p>
+            <ol class="journey-steps">
               <li>
-                <span class="kudos-missions-step">1</span>
+                <span>01</span>
                 <div>
-                  <h3>Pick what to work on</h3>
-                  <p>Anxiety, depression, ADHD, sleep, stress, addiction - choose what matters most right now.</p>
+                  <h3>Start where you are</h3>
+                  <p>Check in with your mood and choose what matters today.</p>
                 </div>
               </li>
               <li>
-                <span class="kudos-missions-step">2</span>
+                <span>02</span>
                 <div>
-                  <h3>Choose your timeline</h3>
-                  <p>7, 14, 21 or 30 days. Longer missions unlock deeper levels and bigger breakthroughs.</p>
+                  <h3>Make one small move</h3>
+                  <p>A moment of focus, a journal entry, or a walk outside.</p>
                 </div>
               </li>
               <li>
-                <span class="kudos-missions-step">3</span>
+                <span>03</span>
                 <div>
-                  <h3>Level up every day</h3>
-                  <p>Complete daily tasks to unlock the next island. Progress you can see, feel, and keep.</p>
-                </div>
-              </li>
-              <li>
-                <span class="kudos-missions-step">4</span>
-                <div>
-                  <h3>Play tools along the way</h3>
-                  <p>Access the mental toolkit from inside your mission - games that match your current journey.</p>
+                  <h3>Give yourself some Kuddos</h3>
+                  <p>
+                    Build your streak, collect little wins, and keep growing.
+                  </p>
                 </div>
               </li>
             </ol>
+            <a class="text-link" href="#download"
+              >Begin your journey <span aria-hidden="true">↗</span></a
+            >
           </div>
-          <div class="kudos-missions-image">
-            <img src="images/hero2.jpeg" alt="Mission map app preview">
-          </div>
-        </div>
-      </section>
-
-      <section class="kudos-toolkit" id="toolkit">
-        <div class="kudos-toolkit-wrap">
-          <div class="kudos-toolkit-content">
-            <p class="kudos-toolkit-eyebrow">Mental toolkit</p>
-            <h2 class="kudos-toolkit-title">
-              Games for
-              <em>your mind.</em>
-            </h2>
-            <p class="kudos-toolkit-copy">
-              14 science-backed exercises. Pick one, play it in 2-5 minutes,
-              feel the difference. No commitment, no pressure. Just you and a
-              game that actually helps.
-            </p>
-          </div>
-          <div class="kudos-toolkit-grid">
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">🌊</span>
-                <h3>Urge Surfer</h3>
-                <p>Ride the craving wave. Don't fight it - surf it.</p>
+          <div class="wizard-scene reveal">
+            <div class="wizard-scene-inner">
+              <p class="scene-overline">EVERY SMALL STEP IS A LITTLE MAGIC</p>
+              <img
+                class="wizard"
+                src="images/kuddos/wizard-still.webp"
+                data-animated="images/kuddos/wizard-animated.avif"
+                data-still="images/kuddos/wizard-still.webp"
+                width="480"
+                height="480"
+                alt="Kuddos’ friendly wizard companion"
+                loading="lazy"
+              />
+              <div class="wizard-message">
+                <span aria-hidden="true">✦</span>
+                <p>
+                  Go gently.<br /><strong>You’re still moving forward.</strong>
+                </p>
               </div>
-              <span class="kudos-toolkit-tag">Addiction</span>
-            </article>
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">🎯</span>
-                <h3>5-4-3-2-1 Game</h3>
-                <p>Sensory grounding hunt. Find your way back.</p>
-              </div>
-              <span class="kudos-toolkit-tag">Anxiety</span>
-            </article>
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">☁️</span>
-                <h3>Cloud Defusion</h3>
-                <p>Watch thoughts float away like clouds.</p>
-              </div>
-              <span class="kudos-toolkit-tag">Anxiety</span>
-            </article>
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">🔒</span>
-                <h3>Worry Vault</h3>
-                <p>Lock your worries. Collect them later.</p>
-              </div>
-              <span class="kudos-toolkit-tag">Anxiety</span>
-            </article>
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">🏆</span>
-                <h3>Tiny Win Jar</h3>
-                <p>Fill it one small win at a time.</p>
-              </div>
-              <span class="kudos-toolkit-tag">Depression</span>
-            </article>
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">⚡</span>
-                <h3>Task Slicer</h3>
-                <p>Break paralysis, slice tasks tiny.</p>
-              </div>
-              <span class="kudos-toolkit-tag">ADHD</span>
-            </article>
-            <article class="kudos-toolkit-card">
-              <div>
-                <span class="kudos-toolkit-icon" aria-hidden="true">✉️</span>
-                <h3>Self-Compassion Letter</h3>
-                <p>Write to yourself like you would to a friend.</p>
-              </div>
-              <span class="kudos-toolkit-tag">Depression</span>
-            </article>
-            <article class="kudos-toolkit-card more-card">
-              <h3>+ And Many More</h3>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="kudos-community" id="community">
-        <div class="kudos-community-wrap">
-          <div class="kudos-community-visual">
-            <img src="images/hero3.png" alt="Community cards preview">
-          </div>
-          <div class="kudos-community-content">
-            <p class="kudos-community-eyebrow">Community</p>
-            <h2 class="kudos-community-title">
-              Healing happens
-              <em>together.</em>
-            </h2>
-            <p class="kudos-community-copy">
-              A feed that feels like you, group rooms for every struggle, and a
-              kudos system that rewards kindness as much as progress.
-            </p>
-            <div class="kudos-community-list">
-              <article class="kudos-community-item">
-                <span class="kudos-community-icon" aria-hidden="true">🤝</span>
-                <div>
-                  <h3>Connect, Support & Grow</h3>
-                  <p>Join people who understand and share your goals.</p>
-                </div>
-              </article>
-              <article class="kudos-community-item">
-                <span class="kudos-community-icon" aria-hidden="true">💬</span>
-                <div>
-                  <h3>Group Chats</h3>
-                  <p>Topic-based rooms where people listen and show up.</p>
-                </div>
-              </article>
-              <article class="kudos-community-item">
-                <span class="kudos-community-icon" aria-hidden="true">📰</span>
-                <div>
-                  <h3>Your Feed</h3>
-                  <p>Real stories and wins tailored to what you care about.</p>
-                </div>
-              </article>
-              <article class="kudos-community-item">
-                <span class="kudos-community-icon" aria-hidden="true">⭐</span>
-                <div>
-                  <h3>Kudos & Leaderboard</h3>
-                  <p>Earn XP for missions and support. Kindness is a superpower.</p>
-                </div>
-              </article>
+              <span class="scene-caption">YOUR JOURNEY. YOUR PACE.</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="kudos-faq" id="faq">
-        <div class="kudos-faq-wrap">
-          <div class="kudos-faq-head">
-            <h2>Frequently asked questions</h2>
-            <p>We're happy to answer your questions</p>
+      <section class="inside section-dark" aria-labelledby="inside-title">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">A PEEK INTO YOUR POCKET-SIZED WORLD</p>
+              <h2 id="inside-title">
+                A little of what<br /><em>you’ll find inside.</em>
+              </h2>
+            </div>
+            <p>
+              Real screens. Little rituals.<br />A place to make your own.<br /><span
+                class="gallery-hint"
+                >Tap a screen to take a closer look.</span
+              >
+            </p>
           </div>
+          <div class="screenshot-gallery">
+            <button
+              type="button"
+              data-preview="0"
+              aria-label="View support partners screenshot"
+            >
+              <img
+                src="images/kuddos/01-support.webp"
+                alt="Find mental support partners"
+                width="600"
+                height="1300"
+                loading="lazy"
+              /><span>Find your people</span>
+            </button>
+            <button
+              type="button"
+              data-preview="1"
+              aria-label="View chat and check-ins screenshot"
+            >
+              <img
+                src="images/kuddos/02-chat.webp"
+                alt="Chat, check in and grow together"
+                width="600"
+                height="1300"
+                loading="lazy"
+              /><span>Grow together</span>
+            </button>
+            <button
+              type="button"
+              data-preview="2"
+              aria-label="View shared focus screenshot"
+            >
+              <img
+                src="images/kuddos/03-focus.webp"
+                alt="Focus together with a support partner"
+                width="600"
+                height="1300"
+                loading="lazy"
+              /><span>Make time to focus</span>
+            </button>
+            <button
+              type="button"
+              data-preview="3"
+              aria-label="View app blocker screenshot"
+            >
+              <img
+                src="images/kuddos/04-app-blocker.webp"
+                alt="Block distractions and find your focus"
+                width="600"
+                height="1300"
+                loading="lazy"
+              /><span>Reclaim your attention</span>
+            </button>
+            <button
+              type="button"
+              data-preview="4"
+              aria-label="View calming games screenshot"
+            >
+              <img
+                src="images/kuddos/05-games.webp"
+                alt="Calming mind games and tools"
+                width="600"
+                height="1300"
+                loading="lazy"
+              /><span>Find your kind of calm</span>
+            </button>
+          </div>
+        </div>
+      </section>
 
-          <div class="kudos-faq-list">
-            <article class="kudos-faq-item is-open">
-              <button class="kudos-faq-question" type="button" aria-expanded="true">
-                <span class="kudos-faq-q-text">Can Kuddos help with mental health?</span>
-                <span class="kudos-faq-toggle" aria-hidden="true">×</span>
-              </button>
-              <div class="kudos-faq-answer">
-                <p>
-                  Yes. Kuddos combines guided missions, quick mental tools, and
-                  supportive community spaces so people can build healthier
-                  habits one day at a time.
-                </p>
-              </div>
-            </article>
+      <section class="faq section-light" id="faq" aria-labelledby="faq-title">
+        <div class="shell faq-grid">
+          <div class="reveal">
+            <p class="eyebrow">A FEW THINGS YOU MIGHT BE WONDERING</p>
+            <h2 id="faq-title">A little<br /><em>clarity.</em></h2>
+            <p>
+              Still have a question?<br /><a
+                class="text-link"
+                href="mailto:support@kuddos.me"
+                >We’re here to help <span aria-hidden="true">↗</span></a
+              >
+            </p>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>What is Kuddos?</summary>
+              <p>
+                Kuddos is a self-care and peer-support app. Find support
+                partners, join community rooms, track your mood, keep a journal,
+                and explore calming games and focus tools—all in a warm, playful
+                world.
+              </p>
+            </details>
+            <details>
+              <summary>Is Kuddos free to download?</summary>
+              <p>
+                Yes. You can download Kuddos for free from the App Store or
+                Google Play. Visit your store listing for current availability
+                and details.
+              </p>
+            </details>
+            <details>
+              <summary>Do I have to talk to people?</summary>
+              <p>
+                You can start with a quiet moment for yourself: a journal entry,
+                a calming game, or a daily check-in. Explore the community
+                whenever you feel ready.
+              </p>
+            </details>
+            <details>
+              <summary>Is Kuddos a replacement for therapy?</summary>
+              <p>
+                No. Kuddos offers general wellness tools, reflection, and peer
+                support. It does not provide diagnosis, treatment, professional
+                therapy, or emergency services.
+              </p>
+            </details>
+            <details>
+              <summary>Where can I learn about privacy?</summary>
+              <p>
+                Read our <a href="/privacy/">Privacy Policy</a> for information
+                about data and your choices. You can also
+                <a href="/delete-account/">request account deletion</a> or
+                contact
+                <a href="mailto:support@kuddos.me">support@kuddos.me</a>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
 
-            <article class="kudos-faq-item">
-              <button class="kudos-faq-question" type="button" aria-expanded="false">
-                <span class="kudos-faq-q-text">What features does Kuddos include?</span>
-                <span class="kudos-faq-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="kudos-faq-answer">
-                <p>
-                  You get structured missions, focus-based mini games, group chat
-                  rooms, a personalized feed, and a kudos leaderboard that rewards
-                  both consistency and support for others.
-                </p>
-              </div>
-            </article>
-
-            <article class="kudos-faq-item">
-              <button class="kudos-faq-question" type="button" aria-expanded="false">
-                <span class="kudos-faq-q-text">Is there a free trial?</span>
-                <span class="kudos-faq-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="kudos-faq-answer">
-                <p>
-                  The app starts with a free experience so you can explore core
-                  tools and see how missions fit your routine before deciding what
-                  you want to keep using long-term.
-                </p>
-              </div>
-            </article>
-
-            <article class="kudos-faq-item">
-              <button class="kudos-faq-question" type="button" aria-expanded="false">
-                <span class="kudos-faq-q-text">What do I need to use Kuddos?</span>
-                <span class="kudos-faq-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="kudos-faq-answer">
-                <p>
-                  You only need a compatible phone and internet connection. Once
-                  you create an account, you can choose your mission track and
-                  start building progress immediately.
-                </p>
-              </div>
-            </article>
-
-            <article class="kudos-faq-item">
-              <button class="kudos-faq-question" type="button" aria-expanded="false">
-                <span class="kudos-faq-q-text">How is my privacy handled?</span>
-                <span class="kudos-faq-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="kudos-faq-answer">
-                <p>
-                  Privacy controls are designed so you can share what feels safe.
-                  Sensitive data is protected, and you can adjust visibility for
-                  profile details, activity, and community participation.
-                </p>
-              </div>
-            </article>
+      <section
+        class="download section-dark"
+        id="download"
+        aria-labelledby="download-title"
+      >
+        <div class="download-glow" aria-hidden="true"></div>
+        <div class="shell download-inner reveal">
+          <img
+            class="download-icon"
+            src="images/kuddos/app-icon.webp"
+            alt=""
+            width="76"
+            height="76"
+            loading="lazy"
+          />
+          <p class="eyebrow">YOUR LITTLE WORLD IS WAITING</p>
+          <h2 id="download-title">
+            A little better.<br /><em>A little more together.</em>
+          </h2>
+          <p>Make room for yourself. We’ll meet you there.</p>
+          <div class="store-links">
+            <a
+              class="store-link"
+              href="https://apps.apple.com/app/id6503298379"
+              target="_blank"
+              rel="noopener"
+              aria-label="Download Kuddos on the App Store"
+              ><img
+                src="images/appstore.png"
+                alt="Download on the App Store"
+                width="150"
+                height="45"
+                loading="lazy" /></a
+            ><a
+              class="store-link"
+              href="https://play.google.com/store/apps/details?id=com.kuddos.app"
+              target="_blank"
+              rel="noopener"
+              aria-label="Get Kuddos on Google Play"
+              ><img
+                src="images/googleplay.png"
+                alt="Get it on Google Play"
+                width="150"
+                height="45"
+                loading="lazy"
+            /></a>
           </div>
         </div>
       </section>
     </main>
-
-    <footer id="footer-1" class="footer division kudos-footer">
-      <div class="kudos-footer-wrap">
-        <div class="kudos-footer-main">
-          <div>
-            <img class="kudos-footer-logo" src="images/splash_logo_n.png" alt="Kuddos logo">
-            <p class="kudos-footer-sub">
-              Build healthier habits with missions, quick tools, and a
-              supportive community.
-            </p>
-          </div>
-
-          <div class="kudos-footer-contact">
-            <p class="kudos-footer-title">Contact ✉️</p>
-            <a href="mailto:support@kuddos.me">support@kuddos.me</a>
-          </div>
-
-          <div class="kudos-footer-download">
-            <p class="kudos-footer-title">Download 📲</p>
-            <div class="kudos-store-row">
-              <a href="https://apps.apple.com/us/app/actx/id6503298379" class="kudos-store" aria-label="Download on the App Store">
-                <img src="images/appstore.png" alt="Download on the App Store">
-              </a>
-              <a href="https://play.google.com/store/apps/details?id=com.kuddos.app" class="kudos-store" aria-label="Get it on Google Play" target="_blank" rel="noopener">
-                <img src="images/googleplay.png" alt="Get it on Google Play">
-              </a>
-            </div>
-          </div>
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-top">
+          <a class="brand" href="/" aria-label="Kuddos home"
+            ><img
+              src="images/kuddos/app-icon.webp"
+              width="36"
+              height="36"
+              alt=""
+            /><span>kuddos<span class="brand-dot">.</span></span></a
+          >
+          <p>A little support. A little magic.</p>
+          <a href="mailto:support@kuddos.me"
+            >Say hello <span aria-hidden="true">↗</span></a
+          >
         </div>
-
-        <div class="kudos-footer-bottom">
-          <div class="kudos-footer-legal">
-            <span>2026 @ Kuddos LLC</span>
-            <a href="/contact/">Contact</a>
-            <a href="/delete-account/">Delete account</a>
-            <a href="/privacy/">Privacy Policy</a>
-            <a href="/terms/">Terms of Service</a>
-          </div>
-          <div class="kudos-footer-social" aria-label="Social links">
-            <a href="https://www.facebook.com/profile.php?id=61559539748734" aria-label="Facebook"><span class="fab fa-facebook-f"></span></a>
-            <a href="https://www.tiktok.com/@kuddos.me" aria-label="TikTok"><span class="fab fa-tiktok"></span></a>
-            <a href="https://www.instagram.com/kuddos.me/" aria-label="Instagram"><span class="fab fa-instagram"></span></a>
-            <a href="https://www.youtube.com/@actxsocial" aria-label="YouTube"><span class="fab fa-youtube"></span></a>
-            <a href="https://www.linkedin.com/company/changegrouppl/" aria-label="LinkedIn"><span class="fab fa-linkedin-in"></span></a>
-          </div>
+        <div class="footer-links">
+          <span>© <span id="year">2026</span> Kuddos</span>
+          <nav aria-label="Legal and support">
+            <a href="/contact/">Contact</a><a href="/privacy/">Privacy</a
+            ><a href="/terms/">Terms</a
+            ><a href="/delete-account/">Delete account</a>
+          </nav>
+          <nav aria-label="Social media">
+            <a
+              href="https://www.instagram.com/kuddos.me/"
+              target="_blank"
+              rel="noopener"
+              >Instagram ↗</a
+            ><a
+              href="https://www.tiktok.com/@kuddos.me"
+              target="_blank"
+              rel="noopener"
+              >TikTok ↗</a
+            >
+          </nav>
         </div>
+        <p class="wellness-note">
+          A space for everyday wellbeing and peer support. Kuddos does not
+          replace professional mental health care.
+        </p>
       </div>
     </footer>
-  </div>
-
-  <script>
-    (function () {
-      if (location.pathname.endsWith("/index.html")) {
-        history.replaceState(null, "", "/" + location.search + location.hash);
-      }
-
-      var header = document.querySelector(".kudos-header");
-      var links = document.querySelectorAll(".kudos-menu a");
-
-      links.forEach(function (link) {
-        link.addEventListener("click", function (event) {
-          var href = this.getAttribute("href") || "";
-          var hashIndex = href.indexOf("#");
-          if (hashIndex === -1) return;
-          var targetId = href.slice(hashIndex);
-          if (targetId.length <= 1) return;
-          var target = document.querySelector(targetId);
-          if (!target) return;
-
-          var path = location.pathname.replace(/\/$/, "") || "/";
-          var onHome = path === "/" || path.endsWith("/index.html");
-          if (!onHome) return;
-
-          event.preventDefault();
-          var headerHeight = header ? header.offsetHeight : 0;
-          var top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 8;
-
-          window.scrollTo({ top: top, behavior: "smooth" });
-        });
-      });
-
-      var faqItems = document.querySelectorAll(".kudos-faq-item");
-      faqItems.forEach(function (item) {
-        var button = item.querySelector(".kudos-faq-question");
-        var answer = item.querySelector(".kudos-faq-answer");
-        var icon = item.querySelector(".kudos-faq-toggle");
-
-        if (!button || !answer || !icon) return;
-
-        if (item.classList.contains("is-open")) {
-          answer.style.maxHeight = answer.scrollHeight + "px";
-        }
-
-        button.addEventListener("click", function () {
-          var isOpen = item.classList.contains("is-open");
-          item.classList.toggle("is-open", !isOpen);
-          button.setAttribute("aria-expanded", String(!isOpen));
-          icon.textContent = isOpen ? "+" : "×";
-
-          if (isOpen) {
-            answer.style.maxHeight = "0px";
-          } else {
-            answer.style.maxHeight = answer.scrollHeight + "px";
-          }
-        });
-      });
-    })();
-  </script>
-</body>
+    <dialog class="preview-dialog" aria-labelledby="preview-title">
+      <div class="preview-toolbar">
+        <h2 id="preview-title">Inside Kuddos</h2>
+        <button
+          class="preview-close"
+          type="button"
+          aria-label="Close screenshot preview"
+        >
+          ×
+        </button>
+      </div>
+      <img
+        id="preview-image"
+        src="images/kuddos/01-support.webp"
+        alt="Find mental support partners"
+        width="600"
+        height="1300"
+      />
+      <div class="preview-controls">
+        <button
+          type="button"
+          class="preview-prev"
+          aria-label="Previous screenshot"
+        >
+          ←</button
+        ><span id="preview-count" aria-live="polite">1 / 5</span
+        ><button
+          type="button"
+          class="preview-next"
+          aria-label="Next screenshot"
+        >
+          →
+        </button>
+      </div>
+    </dialog>
+  </body>
 </html>

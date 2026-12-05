@@ -1,0 +1,18 @@
+{
+  "images/kuddos/01-support.webp": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f7/9e/27f79eda-d84c-7006-fc91-acdadde85bf3/01-support-en-1242x2688.png/600x1300bb.webp",
+  "images/kuddos/02-chat.webp": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/1d/64/0c1d6463-3f9c-7e5b-add8-61d4ade9ac89/02-chat-en-1242x2688.png/600x1300bb.webp",
+  "images/kuddos/03-focus.webp": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/98/73/da9873de-adc5-d79e-7831-20f0f0609b11/03-focus-en-1242x2688.png/600x1300bb.webp",
+  "images/kuddos/04-app-blocker.webp": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/08/46/28084658-494e-04ce-d8bd-d9c4d388b0fe/04-app-blocker-en-1242x2688.png/600x1300bb.webp",
+  "images/kuddos/05-games.webp": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/1d/8d/981d8d0e-f18c-0670-1778-0c1052fba76b/05-games-en-1242x2688.png/600x1300bb.webp",
+  "images/kuddos/wizard-animated.avif": "actx_react/src/assets/images/wizard_idle_animated.avif",
+  "images/kuddos/grove.webp": "actx_react/src/assets/images/wizardGrove/wizard-grove-background-v9.webp",
+  "images/kuddos/focus-cage.webp": "actx_react/src/assets/images/appBlocker/focus-cage.webp",
+  "images/kuddos/breathing-scene.webp": "actx_react/src/assets/images/box-breathing/scene.webp",
+  "images/kuddos/breathing-orb.webp": "actx_react/src/assets/images/box-breathing/orb.webp",
+  "images/kuddos/focus-compass.webp": "actx_react/src/assets/images/partnerWizardActions/focus-compass.webp",
+  "images/kuddos/forest-scene.webp": "actx_react/src/assets/images/forestWalk/world/vista-enchanted.webp",
+  "images/kuddos/journal-book.webp": "actx_react/src/assets/images/personalJournal/cover-front-trimmed.webp",
+  "images/kuddos/candles.webp": "actx_react/src/assets/images/lastWatch/candelabra.webp",
+  "images/kuddos/app-icon.webp": "actx_react/ios/ActX_App/Images.xcassets/AppIcon.appiconset/app_icon_1024.png",
+  "images/kuddos/wizard-still.webp": "First frame of wizard_idle_animated.avif, exported for reduced-motion and offscreen states."
+}
