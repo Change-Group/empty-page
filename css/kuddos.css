@@ -2533,6 +2533,15 @@ html[lang="pl"] .partner-bubble {
 html[lang="pl"] .preview-caption {
   font-size: 16px;
 }
+/* Keep the language switch anchored; shift only the download button beside it. */
+@media (min-width: 1251px) {
+  .nav-links {
+    margin-inline: auto;
+  }
+  .nav-download {
+    margin-left: auto;
+  }
+}
 @media (max-width: 1250px) {
   .nav-download {
     display: none;
