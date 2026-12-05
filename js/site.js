@@ -23,7 +23,22 @@
       menuButton.focus();
     }
   });
-  window.matchMedia("(min-width: 721px)").addEventListener("change", closeMenu);
+  window
+    .matchMedia("(min-width: 1001px)")
+    .addEventListener("change", closeMenu);
+
+  // Routes keep the selected language across navigation. Root URLs always enter Polish.
+  const languageLinks = [...document.querySelectorAll("[data-language]")];
+  const syncLanguageLinks = () => {
+    languageLinks.forEach((link) => {
+      const target = new URL(link.href, location.origin);
+      target.search = location.search;
+      target.hash = location.hash;
+      link.href = target.pathname + target.search + target.hash;
+    });
+  };
+  syncLanguageLinks();
+  window.addEventListener("hashchange", syncLanguageLinks);
 
   document.querySelector("#year").textContent = new Date().getFullYear();
 })();

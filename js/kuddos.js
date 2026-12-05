@@ -1,6 +1,11 @@
 (() => {
   "use strict";
 
+  const t = (text) =>
+    document.documentElement.lang === "pl"
+      ? window.KuddosPolish?.[text] || text
+      : text;
+
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const motionButton = document.querySelector(".motion-toggle");
   let paused = reducedMotion.matches;
@@ -33,8 +38,8 @@
     document.documentElement.classList.toggle("motion-paused", paused);
     motionButton.setAttribute("aria-pressed", String(paused));
     motionButton.textContent = paused
-      ? "Play animations ▷"
-      : "Pause animations Ⅱ";
+      ? t("Play animations ▷")
+      : t("Pause animations Ⅱ");
     syncWizard();
     syncVideos();
   };
@@ -151,8 +156,8 @@
         island.setAttribute("aria-pressed", String(island === button));
       });
       const [title, body] = islandCopy[Number(button.dataset.island)];
-      document.querySelector(".mission-detail strong").textContent = title;
-      document.querySelector(".mission-detail p").textContent = body;
+      document.querySelector(".mission-detail strong").textContent = t(title);
+      document.querySelector(".mission-detail p").textContent = t(body);
       if (button.dataset.island === "2") {
         islandDialog.showModal();
         document.body.classList.add("dialog-open");
@@ -180,27 +185,27 @@
 
   const screenshots = [
     {
-      src: "images/kuddos/01-support.webp",
+      src: "/images/kuddos/01-support.webp",
       title: "Find your people",
       alt: "Find mental support partners in Kuddos",
     },
     {
-      src: "images/kuddos/02-chat.webp",
+      src: "/images/kuddos/02-chat.webp",
       title: "Grow together",
       alt: "Chat, check in and grow together with a fox companion",
     },
     {
-      src: "images/kuddos/03-focus.webp",
+      src: "/images/kuddos/03-focus.webp",
       title: "Focus together",
       alt: "A shared focus timer with a support partner",
     },
     {
-      src: "images/kuddos/04-app-blocker.webp",
+      src: "/images/kuddos/04-app-blocker.webp",
       title: "Reclaim your attention",
       alt: "The Kuddos app blocker with a gold cage and calming tools",
     },
     {
-      src: "images/kuddos/05-games.webp",
+      src: "/images/kuddos/05-games.webp",
       title: "Find your kind of calm",
       alt: "Forest Walk, Last Watch, Mystic Chain and Calm Drawing",
     },
@@ -211,8 +216,8 @@
     const screenshot = screenshots[current];
     const image = document.querySelector("#preview-image");
     image.src = screenshot.src;
-    image.alt = screenshot.alt;
-    document.querySelector("#preview-title").textContent = screenshot.title;
+    image.alt = t(screenshot.alt);
+    document.querySelector("#preview-title").textContent = t(screenshot.title);
     document.querySelector("#preview-count").textContent =
       `${current + 1} / ${screenshots.length}`;
   };

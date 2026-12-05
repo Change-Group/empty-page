@@ -1,25 +1,42 @@
 <!doctype html>
-<html lang="en">
+
+<html lang="pl">
   <head>
+    <script>
+      location.replace("/pl/terms/" + location.search + location.hash);
+    </script>
+    <noscript
+      ><meta content="0; url=/pl/terms/" http-equiv="refresh"
+    /></noscript>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#080d23" />
-    <title>Our Terms & Conditions — Kuddos</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#080d23" name="theme-color" />
+    <title>Nasz regulamin — Kuddos</title>
     <meta
+      content="Przeczytaj regulamin korzystania z Kuddos."
       name="description"
-      content="Read the terms and conditions for using Kuddos."
     />
-    <link rel="canonical" href="https://kuddos.me/terms/" />
-    <link rel="icon" type="image/webp" href="/images/kuddos/app-icon.webp" />
-    <link rel="stylesheet" href="/css/kuddos.css" />
-    <link rel="stylesheet" href="/css/kuddos-pages.css" />
-    <script src="/js/site.js" defer></script>
+    <link href="https://kuddos.me/pl/terms/" rel="canonical" />
+    <link href="/images/kuddos/app-icon.webp" rel="icon" type="image/webp" />
+    <link href="/css/kuddos.css" rel="stylesheet" />
+    <link href="/css/kuddos-pages.css" rel="stylesheet" />
+    <script defer="" src="/js/site.js"></script>
+
+    <link href="https://kuddos.me/pl/terms/" hreflang="pl" rel="alternate" />
+    <link href="https://kuddos.me/en/terms/" hreflang="en" rel="alternate" />
+    <link
+      href="https://kuddos.me/pl/terms/"
+      hreflang="x-default"
+      rel="alternate"
+    />
+    <meta content="pl_PL" property="og:locale" />
+    <meta content="en_US" property="og:locale:alternate" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
     <header class="site-header">
-      <nav aria-label="Main navigation" class="nav shell">
-        <a aria-label="Kuddos home" class="brand" href="/"
+      <nav aria-label="Nawigacja główna" class="nav shell">
+        <a aria-label="Strona główna Kuddos" class="brand" href="/pl/"
           ><img
             alt=""
             height="40"
@@ -36,715 +53,686 @@
           Menu <span aria-hidden="true">☰</span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="/#community">Find your people</a
-          ><a href="/#toolkit">Find your calm</a
-          ><a href="/#accountability">Accountability</a
-          ><a href="/#missions">Missions</a>
+          <a href="/pl/#community">Znajdź swoich ludzi</a
+          ><a href="/pl/#toolkit">Znajdź spokój</a
+          ><a href="/pl/#accountability">Partner do działania</a
+          ><a href="/pl/#missions">Misje</a>
         </div>
-        <a class="button button-gold nav-download" href="/#download"
-          >Get Kuddos <span aria-hidden="true">↗</span></a
+        <a class="button button-gold nav-download" href="/pl/#download"
+          >Pobierz Kuddos <span aria-hidden="true">↗</span></a
         >
+
+        <div aria-label="Język strony" class="language-switch" role="group">
+          <a
+            aria-label="English"
+            data-language="en"
+            href="/en/terms/"
+            hreflang="en"
+            lang="en"
+            >EN</a
+          ><a
+            aria-current="true"
+            aria-label="Polski"
+            data-language="pl"
+            href="/pl/terms/"
+            hreflang="pl"
+            lang="pl"
+            >PL</a
+          >
+        </div>
       </nav>
     </header>
     <main id="main">
       <section class="page-hero">
         <div class="shell">
-          <a class="back-link" href="/">← Back to our little world</a>
-          <p class="eyebrow">KUDDOS / TERMS</p>
-          <h1>Our Terms & Conditions</h1>
-          <p class="page-date">Last Modified: April 25, 2024</p>
+          <a class="back-link" href="/pl/">← Wróć do naszego małego świata</a>
+          <p class="eyebrow">KUDDOS / REGULAMIN</p>
+          <h1>Nasz regulamin</h1>
+          <p class="page-date">Ostatnia aktualizacja: 25 kwietnia 2024 r.</p>
         </div>
       </section>
       <section class="legal-main section-light">
         <div class="shell legal-layout">
           <aside class="legal-sidebar">
-            <p class="eyebrow">ON THIS PAGE</p>
-            <nav aria-label="Table of contents">
-              <a href="#section-1">Account Creation and Information Accuracy</a
-              ><a href="#section-2">Confidentiality and Security of Account</a
-              ><a href="#section-3">Data Use and Privacy</a
-              ><a href="#section-4">User Conduct and Responsibilities</a
-              ><a href="#section-5">Prohibited Activities</a
-              ><a href="#section-6">Accessibility Commitment</a
-              ><a href="#section-7">Content Ownership and Licensing</a
-              ><a href="#section-8">General</a
-              ><a href="#section-9">Service Modifications and Availability</a
-              ><a href="#section-10">Geographical Location</a
-              ><a href="#section-11">Arbitration and Dispute Resolution</a
-              ><a href="#section-12">Termination</a
-              ><a href="#section-13">Disclaimers and Limitations of Liability</a
-              ><a href="#section-14">Changes to Terms and Conditions</a>
+            <p class="eyebrow">NA TEJ STRONIE</p>
+            <nav aria-label="Spis treści">
+              <a href="#section-1">Tworzenie konta i poprawność informacji</a
+              ><a href="#section-2">Poufność i bezpieczeństwo konta</a
+              ><a href="#section-3">Wykorzystanie danych i prywatność</a
+              ><a href="#section-4">Zachowanie i obowiązki użytkowników</a
+              ><a href="#section-5">Zabronione działania</a
+              ><a href="#section-6">Zobowiązanie do zapewnienia dostępności</a
+              ><a href="#section-7">Własność treści i licencje</a
+              ><a href="#section-8">Postanowienia ogólne</a
+              ><a href="#section-9">Zmiany i dostępność usług</a
+              ><a href="#section-10">Lokalizacja geograficzna</a
+              ><a href="#section-11">Arbitraż i rozstrzyganie sporów</a
+              ><a href="#section-12">Zakończenie korzystania z usług</a
+              ><a href="#section-13"
+                >Wyłączenia i ograniczenia odpowiedzialności</a
+              ><a href="#section-14">Zmiany regulaminu</a>
             </nav>
-            <a class="text-link" href="/contact/">Questions? Get in touch ↗</a>
+            <a class="text-link" href="/pl/contact/"
+              >Masz pytania? Napisz do nas ↗</a
+            >
           </aside>
-          <article class="legal-copy" aria-label="Our Terms & Conditions">
+          <article aria-label="Nasz regulamin" class="legal-copy">
             <div class="legal-section">
               <p class="p-lg">
-                Welcome to <span class="txt-700">Kuddos</span>. By accessing or
-                using Kuddos, you acknowledge that you have thoroughly read,
-                fully understood, and agree to be bound by the Terms and
-                Conditions set forth herein. Your continued use of the app
-                constitutes your acceptance of any revisions or updates to these
-                terms, which may be issued from time to time. If
-                <span class="yellow-color"> you do not agree </span> with any
-                part of the current or updated terms, you must
-                <span class="yellow-color">
-                  cease using Kuddos immediately </span
-                >.
+                Witamy w Kuddos. Uzyskując dostęp do Kuddos lub korzystając z
+                niego, potwierdzasz dokładne zapoznanie się z niniejszym
+                Regulaminem, pełne zrozumienie jego treści i zgodę na jego
+                przestrzeganie. Dalsze korzystanie z aplikacji oznacza
+                akceptację zmian lub aktualizacji tych warunków, które mogą być
+                wprowadzane okresowo. Jeśli nie zgadzasz się z jakąkolwiek
+                częścią obecnych lub zaktualizowanych warunków, musisz
+                natychmiast zaprzestać korzystania z Kuddos.
               </p>
             </div>
             <div class="legal-section">
-              <h2 id="section-1">Account Creation and Information Accuracy</h2>
-
+              <h2 id="section-1">Tworzenie konta i poprawność informacji</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">When creating an account</span>, you
-                    are obligated to provide information that is both accurate
-                    and complete. This includes, but is not limited to, your
-                    full legal name, current address, a valid email address, age
-                    and any other information requested during the signup
-                    process.
+                    Tworząc konto, masz obowiązek podać prawdziwe i kompletne
+                    informacje. Obejmuje to między innymi pełne imię i nazwisko
+                    zgodne z dokumentami, aktualny adres, prawidłowy adres
+                    e-mail, wiek oraz wszelkie inne informacje wymagane podczas
+                    rejestracji.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">You may be required to verify</span>
-                    the accuracy of the information provided through
-                    authentication methods such as email confirmation. Failure
-                    to complete verification may result in delayed activation or
-                    suspension of your account.
+                    Możemy wymagać potwierdzenia poprawności podanych informacji
+                    za pomocą metod uwierzytelniania, takich jak potwierdzenie
+                    adresu e-mail. Brak weryfikacji może opóźnić aktywację konta
+                    lub skutkować jego zawieszeniem.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Please be advised</span> that when you
-                    provide your usernames or any identifiers from third-party
-                    platforms such as Instagram or TikTok (<span class="txt-700"
-                      >"External Platforms"</span
-                    >), we do not verify the accuracy of such information. We
-                    are
-                    <span class="yellow-color"
-                      >not affiliated with, endorsed by,</span
-                    >
-                    or in any way officially connected to these External
-                    Platforms. The inclusion of such identifiers on our service
-                    is for user convenience and functionality only, and should
-                    not be interpreted as a partnership or formal association
-                    with these External Platforms.
+                    Jeśli podajesz nazwy użytkownika lub inne identyfikatory z
+                    platform zewnętrznych, takich jak Instagram lub TikTok
+                    („Platformy zewnętrzne”), nie weryfikujemy poprawności tych
+                    informacji. Nie jesteśmy powiązani z tymi platformami, nie
+                    są one naszymi oficjalnymi partnerami ani nie udzielają nam
+                    poparcia. Zamieszczenie takich identyfikatorów w naszej
+                    usłudze służy wyłącznie wygodzie użytkowników i
+                    funkcjonalności i nie powinno być interpretowane jako
+                    partnerstwo lub formalne powiązanie z Platformami
+                    zewnętrznymi.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-2">Confidentiality and Security of Account</h2>
-
+              <h2 id="section-2">Poufność i bezpieczeństwo konta</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">You are solely responsible</span> for
-                    maintaining the confidentiality of your account password and
-                    login credentials. It is
-                    <span class="skyblue-color">highly recommended</span> to use
-                    strong, unique passwords for your account and update them
-                    regularly.
+                    Wyłącznie Ty odpowiadasz za zachowanie poufności hasła i
+                    danych logowania do konta. Zdecydowanie zalecamy stosowanie
+                    silnych, unikalnych haseł i ich regularną zmianę.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">You must notify</span> us immediately
-                    if you suspect any unauthorized use of your account or any
-                    other breach of security. We will provide instructions on
-                    how to secure your account and mitigate any potential
-                    damages.
+                    Musisz niezwłocznie powiadomić nas o podejrzeniu
+                    nieuprawnionego użycia konta lub innego naruszenia
+                    bezpieczeństwa. Przekażemy instrukcje zabezpieczenia konta i
+                    ograniczenia ewentualnych szkód.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Regularly review your account</span>
-                    settings and access privileges and ensure that any
-                    <span class="yellow-color">sensitive information</span> is
-                    kept private and secure.
+                    Regularnie sprawdzaj ustawienia konta i uprawnienia dostępu
+                    oraz dbaj o to, aby informacje wrażliwe pozostawały prywatne
+                    i bezpieczne.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-3">Data Use and Privacy</h2>
-
+              <h2 id="section-3">Wykorzystanie danych i prywatność</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">By using our services,</span>, you
-                    consent to the collection, use, and sharing of your personal
-                    data as outlined in our Privacy Policy.
+                    Korzystając z naszych usług, wyrażasz zgodę na zbieranie,
+                    wykorzystywanie i udostępnianie danych osobowych zgodnie z
+                    naszą Polityką prywatności.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">We collect your personal data</span>
-                    to enhance service delivery, process transactions,
-                    communicate with you about your account and our services,
-                    and for security purposes.
+                    Zbieramy dane osobowe, aby usprawniać świadczenie usług,
+                    przetwarzać transakcje, kontaktować się z Tobą w sprawach
+                    konta i usług oraz zapewniać bezpieczeństwo.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500"
-                      >We do not sell your personal data</span
-                    >
-                    We may share your data with third parties in accordance with
-                    our Privacy Policy, which may include service providers,
-                    regulatory authorities, or as required by law.
+                    Nie sprzedajemy Twoich danych osobowych. Możemy udostępniać
+                    je podmiotom trzecim zgodnie z Polityką prywatności, w tym
+                    usługodawcom, organom regulacyjnym lub w przypadkach
+                    wymaganych prawem.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500"
-                      >We implement robust security measures</span
-                    >
-                    to protect your data from unauthorised access, alteration,
-                    and destruction. Your data is stored securely, and access is
-                    strictly controlled.
+                    Wdrażamy solidne środki bezpieczeństwa, aby chronić dane
+                    przed nieuprawnionym dostępem, zmianą i zniszczeniem. Dane
+                    są bezpiecznie przechowywane, a dostęp do nich podlega
+                    ścisłej kontroli.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">You have the right to access</span> ,
-                    correct, or delete your personal data. Our
-                    <a href="/privacy/" style="text-decoration: underline"
-                      >Privacy Policy</a
-                    >
-                    provides detailed information on how you can exercise these
-                    rights.
+                    Masz prawo dostępu do swoich danych osobowych, ich
+                    poprawienia lub usunięcia. Nasza
+                    <a href="/pl/privacy/">Polityka prywatności</a> zawiera
+                    szczegółowe informacje o sposobie korzystania z tych praw.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-4">User Conduct and Responsibilities</h2>
-
-              <h5 class="h5-sm">Respectful Behavior:</h5>
+              <h2 id="section-4">Zachowanie i obowiązki użytkowników</h2>
+              <h5 class="h5-sm">Zachowanie oparte na szacunku:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">You agree to conduct</span> yourself
-                    with respect towards all users, acknowledging their rights
-                    and dignity. Discrimination, harassment, or any form of
-                    abusive behavior will not be tolerated.
+                    Zobowiązujesz się traktować wszystkich użytkowników z
+                    szacunkiem, uznając ich prawa i godność. Dyskryminacja,
+                    nękanie ani jakiekolwiek obraźliwe zachowania nie będą
+                    tolerowane.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Engage with other</span> users in a
-                    way that is considerate of diverse backgrounds and cultures.
-                  </p>
-                </li>
-              </ul>
-              <h5 class="h5-sm">Appropriate Use of Services:</h5>
-              <ul class="simple-list">
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">The services provided by Kuddos</span>
-                    are intended solely for personal, non-commercial use.
-                    <span class="yellow-color">You are prohibited</span> from
-                    using the app for business dealings, advertising, or any
-                    form of commercial solicitation unless expressly authorized
-                    by Kuddos.
-                  </p>
-                </li>
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">Ensure that your</span> use of our
-                    services complies with all applicable local, state,
-                    national, and international laws and regulations.
+                    Kontaktuj się z innymi użytkownikami z uwzględnieniem
+                    różnorodności ich pochodzenia i kultur.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Reporitng:</h5>
+              <h5 class="h5-sm">Właściwe korzystanie z usług:</h5>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Your safety and comfort</span> are our
-                    top priorities. If you encounter any form of abusive
-                    behaviour or content that makes you feel uncomfortable or
-                    threatened by another user, please do not hesitate to
-                    <span class="skyblue-color">use our reporting feature</span
-                    >. By doing so, you help us maintain a safe and respectful
-                    environment for everyone. Reports are confidential, and our
-                    team will take appropriate actions to address the issue
-                    promptly.
+                    Usługi Kuddos są przeznaczone wyłącznie do osobistego,
+                    niekomercyjnego użytku. Zabronione jest korzystanie z
+                    aplikacji do działalności biznesowej, reklamy lub
+                    jakiejkolwiek formy pozyskiwania klientów bez wyraźnej zgody
+                    Kuddos.
+                  </p>
+                </li>
+                <li class="list-item">
+                  <p class="p-lg">
+                    Upewnij się, że korzystasz z usług zgodnie ze wszystkimi
+                    obowiązującymi przepisami lokalnymi, regionalnymi, krajowymi
+                    i międzynarodowymi.
+                  </p>
+                </li>
+              </ul>
+              <h5 class="h5-sm">Zgłaszanie:</h5>
+              <ul class="simple-list">
+                <li class="list-item">
+                  <p class="p-lg">
+                    Twoje bezpieczeństwo i komfort są dla nas priorytetem. Jeśli
+                    spotkasz się z obraźliwym zachowaniem lub treściami innego
+                    użytkownika, które wywołują dyskomfort lub poczucie
+                    zagrożenia, skorzystaj z funkcji zgłaszania. Pomagasz w ten
+                    sposób utrzymywać bezpieczne i pełne szacunku środowisko dla
+                    wszystkich. Zgłoszenia są poufne, a nasz zespół podejmie
+                    odpowiednie działania, aby szybko rozwiązać problem.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-5">Prohibited Activities</h2>
-
-              <h5 class="h5-sm">Illegal Activities:</h5>
+              <h2 id="section-5">Zabronione działania</h2>
+              <h5 class="h5-sm">Działania niezgodne z prawem:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">You are strictly prohibited</span>
-                    from using Kuddos to engage in, promote, or facilitate any
-                    illegal activities. This includes, but is not limited to,
-                    illegal drug transactions, trafficking, and any forms of
-                    financial fraud.
+                    Surowo zabrania się wykorzystywania Kuddos do prowadzenia,
+                    promowania lub ułatwiania jakichkolwiek działań niezgodnych
+                    z prawem. Obejmuje to między innymi nielegalny handel
+                    narkotykami, nielegalny handel oraz wszelkie formy oszustw
+                    finansowych.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Unless specifically authorized</span>
-                    by applicable laws and regulations, using the app for
-                    gambling, betting, or any related activities is strictly
-                    forbidden.
-                  </p>
-                </li>
-              </ul>
-              <h5 class="h5-sm">Malicious Software and Cyber Threats:</h5>
-              <ul class="simple-list">
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">Do not spread</span>, create, or
-                    upload any software that can potentially harm the system,
-                    other users, or compromise the service, such as viruses,
-                    worms, Trojan horses, or any other malicious code.
-                  </p>
-                </li>
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">Engaging in any activity</span> that
-                    disrupts, diminishes the quality of, interferes with the
-                    performance of, or impairs the functionality of the app or
-                    any associated services and networks is prohibited.
+                    O ile nie zezwalają na to wyraźnie obowiązujące przepisy,
+                    korzystanie z aplikacji do hazardu, zakładów lub powiązanych
+                    działań jest surowo zabronione.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Unauthorized Access and Security Breaches:</h5>
+              <h5 class="h5-sm">Złośliwe oprogramowanie i cyberzagrożenia:</h5>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Attempting to gain</span> unauthorized
-                    access to any part of Kuddos, its related systems, or
-                    networks connected to the app, whether through hacking,
-                    password mining, or any other means, is strictly prohibited.
+                    Nie rozpowszechniaj, nie twórz ani nie przesyłaj
+                    oprogramowania mogącego zaszkodzić systemowi, innym
+                    użytkownikom lub usłudze, takiego jak wirusy, robaki, konie
+                    trojańskie lub inny złośliwy kod.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">You may not test</span>, scan, or
-                    probe the vulnerability of the app or any associated system
-                    or network, nor breach or attempt to breach the security or
-                    authentication measures without proper authorization.
-                  </p>
-                </li>
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">Intercepting or attempting</span> to
-                    intercept data not intended for you is forbidden.
+                    Zabronione są działania, które zakłócają działanie aplikacji
+                    lub powiązanych usług i sieci, obniżają ich jakość,
+                    wydajność lub funkcjonalność.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Interference with Services:</h5>
+              <h5 class="h5-sm">
+                Nieuprawniony dostęp i naruszenia bezpieczeństwa:
+              </h5>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Activities that interfere</span> with
-                    or disrupt the service provided by Kuddos or the servers and
-                    networks which host our services are prohibited. This
-                    includes denial-of-service (DoS) attacks or any other
-                    intentional disruptions.
+                    Próby uzyskania nieuprawnionego dostępu do jakiejkolwiek
+                    części Kuddos, powiązanych systemów lub sieci połączonych z
+                    aplikacją, poprzez włamania, pozyskiwanie haseł lub w inny
+                    sposób, są surowo zabronione.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Exploiting app resources</span> beyond
-                    what is provided for normal operational purposes, such as
-                    automated data scraping or excessive requests to the
-                    servers, is not allowed.
+                    Bez odpowiedniego upoważnienia nie wolno testować, skanować
+                    ani badać podatności aplikacji lub powiązanych systemów i
+                    sieci ani naruszać lub próbować naruszać zabezpieczeń i
+                    mechanizmów uwierzytelniania.
+                  </p>
+                </li>
+                <li class="list-item">
+                  <p class="p-lg">
+                    Przechwytywanie lub próby przechwytywania danych, które nie
+                    są przeznaczone dla Ciebie, są zabronione.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Manipulation and Fraud:</h5>
+              <h5 class="h5-sm">Zakłócanie działania usług:</h5>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Impersonating another user</span>,
-                    person, or entity, or falsely claiming an affiliation with
-                    any person or entity, is prohibited.
+                    Zabronione są działania zakłócające usługi Kuddos lub
+                    serwery i sieci, które je obsługują. Obejmuje to ataki
+                    odmowy usługi (DoS) i inne celowe zakłócenia.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Engaging in practices</span> meant to
-                    deceive, mislead, or trick others, such as phishing,
-                    "pharming", "spoofing", or manipulating identifiers in order
-                    to disguise the origin of any content transmitted through
-                    Kuddos, is forbidden
+                    Niedozwolone jest wykorzystywanie zasobów aplikacji w
+                    zakresie wykraczającym poza zwykłe cele operacyjne, na
+                    przykład przez automatyczne masowe pobieranie danych lub
+                    nadmierną liczbę żądań do serwerów.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Enforcement and Consequences:</h5>
+              <h5 class="h5-sm">Manipulacja i oszustwa:</h5>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos reserves the right</span> to
-                    monitor all activities on its platform to ensure compliance
-                    with these terms. Any violation of these prohibited
-                    activities may result in immediate suspension or termination
-                    of your account and may subject you to civil liability or
-                    criminal prosecution.
+                    Zabronione jest podszywanie się pod innego użytkownika,
+                    osobę lub podmiot oraz fałszywe twierdzenie o powiązaniu z
+                    jakąkolwiek osobą lub podmiotem.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Users are encouraged</span> to report
-                    any suspicious or unauthorized activities to Kuddos
-                    immediately to help maintain the security and integrity of
-                    the app.
+                    Zabronione są praktyki mające oszukiwać lub wprowadzać
+                    innych w błąd, takie jak phishing, pharming, spoofing lub
+                    manipulowanie identyfikatorami w celu ukrycia pochodzenia
+                    treści przesyłanych przez Kuddos.
+                  </p>
+                </li>
+              </ul>
+              <h5 class="h5-sm">Egzekwowanie zasad i konsekwencje:</h5>
+              <ul class="simple-list">
+                <li class="list-item">
+                  <p class="p-lg">
+                    Kuddos zastrzega sobie prawo do monitorowania wszelkiej
+                    aktywności na platformie w celu zapewnienia zgodności z
+                    niniejszymi warunkami. Naruszenie zakazów może skutkować
+                    natychmiastowym zawieszeniem lub zamknięciem konta oraz
+                    pociągnięciem do odpowiedzialności cywilnej lub karnej.
+                  </p>
+                </li>
+                <li class="list-item">
+                  <p class="p-lg">
+                    Zachęcamy użytkowników do niezwłocznego zgłaszania Kuddos
+                    wszelkich podejrzanych lub nieuprawnionych działań, aby
+                    pomóc utrzymać bezpieczeństwo i integralność aplikacji.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-6">Accessibility Commitment</h2>
-
+              <h2 id="section-6">Zobowiązanie do zapewnienia dostępności</h2>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">At Kuddos, we are dedicated</span> to
-                    providing an inclusive and accessible experience for all our
-                    users, including those with disabilities. We strive to
-                    continually improve our app’s usability based on the
-                    principles of the Web Content Accessibility Guidelines
-                    (WCAG) 2.1, aiming for compliance with Level AA standards
+                    W Kuddos dbamy o włączające i dostępne doświadczenia
+                    wszystkich użytkowników, w tym osób z niepełnosprawnościami.
+                    Dążymy do ciągłego doskonalenia użyteczności aplikacji
+                    zgodnie z zasadami Wytycznych dotyczących dostępności treści
+                    internetowych (WCAG) 2.1, mając na celu zgodność z poziomem
+                    AA.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-7">Content Ownership and Licensing</h2>
-
-              <h5 class="h5-sm">Ownership of Your Content:</h5>
+              <h2 id="section-7">Własność treści i licencje</h2>
+              <h5 class="h5-sm">Własność Twoich treści:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">Any content that you create</span>,
-                    upload, post, or otherwise make available on Kuddos remains
-                    your property. You retain all your ownership rights to your
-                    content, including any text, images, videos, and other types
-                    of media.
+                    Wszelkie treści, które tworzysz, przesyłasz, publikujesz lub
+                    w inny sposób udostępniasz w Kuddos, pozostają Twoją
+                    własnością. Zachowujesz wszystkie prawa własności do swoich
+                    treści, w tym tekstów, obrazów, filmów i innych rodzajów
+                    mediów.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">You are solely responsible</span> for
-                    ensuring that you possess the necessary rights to the
-                    content you upload and that it does not infringe on the
-                    rights of any third party.
-                  </p>
-                </li>
-              </ul>
-              <h5 class="h5-sm">Grant of License to Kuddos:</h5>
-              <ul class="simple-list">
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">By posting content to Kuddos</span>,
-                    you grant us a non-exclusive, royalty-free, transferable,
-                    sub-licensable, worldwide license to use, reproduce,
-                    distribute, prepare derivative works of, display, and
-                    perform the content in connection with the service provided
-                    by Kuddos and its affiliates. This includes promoting and
-                    redistributing part or all of the service (and derivative
-                    works thereof) in any media formats and through any media
-                    channels.
-                  </p>
-                </li>
-                <li class="list-item">
-                  <p class="p-lg">
-                    <span class="txt-500">This license allows Kuddos</span> to
-                    make your content available to the rest of the world and to
-                    let others do the same. However, Kuddos will only use your
-                    content in ways necessary to provide and improve our
-                    services, to promote new services, or in other ways you
-                    explicitly authorize.
+                    Wyłącznie Ty odpowiadasz za posiadanie niezbędnych praw do
+                    przesyłanych treści oraz za to, aby nie naruszały praw osób
+                    trzecich.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Intellectual Property Rights:</h5>
+              <h5 class="h5-sm">Udzielenie licencji Kuddos:</h5>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos respects</span> the
-                    intellectual property rights of others and expects you to do
-                    the same. You must not upload, download, display, perform,
-                    transmit, or distribute any content that infringes upon the
-                    intellectual property rights of others.
+                    Publikując treści w Kuddos, udzielasz nam niewyłącznej,
+                    nieodpłatnej, zbywalnej, ogólnoświatowej licencji z prawem
+                    do udzielania sublicencji na wykorzystywanie, powielanie,
+                    rozpowszechnianie, przygotowywanie opracowań, wyświetlanie i
+                    publiczne wykonywanie treści w związku z usługami Kuddos i
+                    jego podmiotów powiązanych. Obejmuje to promowanie i dalsze
+                    rozpowszechnianie części lub całości usługi oraz jej
+                    opracowań w dowolnych formatach i kanałach medialnych.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">If you believe that</span> your
-                    copyright or intellectual property rights have been
-                    infringed by another user on Kuddos, please inform us
-                    following our infringement claim process, which is outlined
-                    in our Terms of Service.
+                    Licencja ta pozwala Kuddos udostępniać Twoje treści światu i
+                    umożliwiać innym to samo. Kuddos będzie jednak wykorzystywać
+                    treści wyłącznie w sposób niezbędny do świadczenia i
+                    ulepszania usług, promowania nowych usług lub w inny sposób,
+                    na który wyraźnie zezwolisz.
+                  </p>
+                </li>
+              </ul>
+              <h5 class="h5-sm">Prawa własności intelektualnej:</h5>
+              <ul class="simple-list">
+                <li class="list-item">
+                  <p class="p-lg">
+                    Kuddos szanuje prawa własności intelektualnej innych osób i
+                    oczekuje tego samego od Ciebie. Nie wolno przesyłać,
+                    pobierać, wyświetlać, wykonywać, przekazywać ani
+                    rozpowszechniać treści naruszających prawa własności
+                    intelektualnej innych osób.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">All rights, title</span>, and interest
-                    in and to the Kuddos software, including any updates,
-                    enhancements, and new features are owned by Kuddos or its
-                    licensors. Except for the limited license granted to you, no
-                    transfer of intellectual property rights is made under this
-                    Agreement.
+                    Jeśli uważasz, że inny użytkownik Kuddos naruszył Twoje
+                    prawa autorskie lub prawa własności intelektualnej,
+                    poinformuj nas o tym zgodnie z procedurą zgłaszania naruszeń
+                    opisaną w naszym Regulaminie.
+                  </p>
+                </li>
+                <li class="list-item">
+                  <p class="p-lg">
+                    Wszelkie prawa, tytuły prawne i udziały w oprogramowaniu
+                    Kuddos, w tym aktualizacjach, ulepszeniach i nowych
+                    funkcjach, należą do Kuddos lub jego licencjodawców. Poza
+                    udzieloną Ci ograniczoną licencją niniejsza Umowa nie
+                    przenosi żadnych praw własności intelektualnej.
                   </p>
                 </li>
               </ul>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">By sharing your content</span> through
-                    Kuddos, you allow other users to access, display, view,
-                    store, and reproduce such content for personal use.
+                    Udostępniając treści za pośrednictwem Kuddos, pozwalasz
+                    innym użytkownikom uzyskiwać do nich dostęp, wyświetlać je,
+                    przeglądać, przechowywać i powielać do użytku osobistego.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">The above licenses</span> granted by
-                    you in your user content terminate when you remove or delete
-                    your content from Kuddos. However, you acknowledge that the
-                    license may continue perpetually if your content has been
-                    shared with others and they have not deleted it or it was
-                    used as part of an aggregate data set that is irrevocable
-                    due to its nature.
+                    Powyższe licencje udzielone przez Ciebie na treści wygasają
+                    z chwilą ich usunięcia z Kuddos. Przyjmujesz jednak do
+                    wiadomości, że licencja może obowiązywać bezterminowo, jeśli
+                    treści zostały udostępnione innym osobom, które ich nie
+                    usunęły, lub zostały wykorzystane w zagregowanym zbiorze
+                    danych, którego nie można odwrócić ze względu na jego
+                    charakter.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-8">General</h2>
-
+              <h2 id="section-8">Postanowienia ogólne</h2>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos does not</span> claim ownership
-                    of your content and will not sell your content to any third
-                    party.
+                    Kuddos nie rości sobie praw własności do Twoich treści i nie
+                    będzie ich sprzedawać żadnemu podmiotowi trzeciemu.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We may format your content</span> for
-                    display throughout Kuddos, but we will not modify the
-                    essential aspects of your content without your permission.
+                    Możemy formatować treści na potrzeby ich wyświetlania w
+                    Kuddos, ale nie zmienimy ich istotnych elementów bez Twojej
+                    zgody.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-9">Service Modifications and Availability</h2>
-
-              <h5 class="h5-sm">Modification of Services:</h5>
+              <h2 id="section-9">Zmiany i dostępność usług</h2>
+              <h5 class="h5-sm">Zmiany usług:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos reserves the right</span> to
-                    modify, suspend, or discontinue, temporarily or permanently,
-                    the services or any part thereof, at our sole discretion,
-                    with or without notice to you.
+                    Kuddos zastrzega sobie prawo do zmiany, zawieszenia lub
+                    zakończenia świadczenia usług lub ich części, tymczasowo lub
+                    na stałe, według własnego uznania, z powiadomieniem lub bez
+                    powiadomienia.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">While we aim to</span> provide
-                    reasonable notice when making significant changes to our
-                    services, circumstances may require immediate changes
-                    without prior announcement.
+                    Choć staramy się przekazywać odpowiednie powiadomienia o
+                    istotnych zmianach usług, okoliczności mogą wymagać
+                    natychmiastowych zmian bez wcześniejszego ogłoszenia.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Service Availability:</h5>
+              <h5 class="h5-sm">Dostępność usług:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We do not guarantee that</span> the
-                    services will always be available or uninterrupted. The
-                    services may be inaccessible during periods of maintenance,
-                    upgrades, emergency repairs, or due to failure of
-                    telecommunications links and equipment that are beyond our
-                    control.
+                    Nie gwarantujemy stałej ani nieprzerwanej dostępności usług.
+                    Mogą być niedostępne podczas konserwacji, aktualizacji,
+                    napraw awaryjnych lub z powodu niezależnych od nas awarii
+                    łączy i urządzeń telekomunikacyjnych.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos is not liable</span> if the app
-                    is unavailable at any time or for any period, whether due to
-                    external factors or decisions made by Kuddos in regard to
-                    the operation and maintenance of the service.
+                    Kuddos nie ponosi odpowiedzialności za niedostępność
+                    aplikacji w dowolnym momencie lub przez dowolny okres,
+                    niezależnie od tego, czy wynika ona z czynników
+                    zewnętrznych, czy decyzji Kuddos dotyczących działania i
+                    utrzymania usługi.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-10">Geographical Location</h2>
-
+              <h2 id="section-10">Lokalizacja geograficzna</h2>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500"> Our services offer</span> features
-                    that make use of geographical location data to enhance user
-                    experience and service functionality. For features such as
-                    connecting with nearby users, geographical location is
-                    essential.
+                    Nasze usługi oferują funkcje wykorzystujące dane o
+                    lokalizacji geograficznej w celu poprawy doświadczeń
+                    użytkownika i funkcjonalności usługi. Lokalizacja jest
+                    niezbędna w przypadku takich funkcji jak nawiązywanie
+                    kontaktu z użytkownikami w pobliżu.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">
-                      To utilise these location-based</span
-                    >
-                    features, you must consent to and enable location services
-                    on your device via the device settings. When you enable
-                    location services, you allow us to collect and use your
-                    location data to provide and improve these features.
+                    Aby korzystać z tych funkcji, musisz wyrazić zgodę i włączyć
+                    usługi lokalizacyjne w ustawieniach urządzenia. Włączenie
+                    usług lokalizacyjnych pozwala nam zbierać i wykorzystywać
+                    dane o Twoim położeniu do udostępniania i ulepszania tych
+                    funkcji.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500"> Please be aware that</span> if you
-                    choose not to allow access to your location data, you will
-                    still be able to use the app, but you will not have access
-                    to certain features that require location information. This
-                    limitation may affect the overall functionality and
-                    experience of the app.
+                    Jeśli nie zezwolisz na dostęp do danych o lokalizacji, nadal
+                    możesz korzystać z aplikacji, ale nie będziesz mieć dostępu
+                    do niektórych funkcji wymagających tych informacji.
+                    Ograniczenie to może wpływać na ogólną funkcjonalność i
+                    doświadczenie korzystania z aplikacji.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500"> By using our services</span>, you
-                    agree to the collection and use of your location information
-                    as outlined above and acknowledge that denying such
-                    permissions may limit the service's functionality.
+                    Korzystając z naszych usług, zgadzasz się na zbieranie i
+                    wykorzystywanie informacji o lokalizacji zgodnie z powyższym
+                    opisem oraz przyjmujesz do wiadomości, że odmowa takich
+                    uprawnień może ograniczyć funkcjonalność usługi.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-11">Arbitration and Dispute Resolution</h2>
+              <h2 id="section-11">Arbitraż i rozstrzyganie sporów</h2>
               <p class="p-lg">
-                <span class="txt-500"> In the event of any dispute</span>,
-                claim, question, or disagreement arising from or related to this
-                Agreement or the breach thereof, the parties hereto shall use
-                their best efforts to settle the dispute, claim, question, or
-                disagreement. To this effect, they shall consult and negotiate
-                with each other in good faith and, recognizing their mutual
-                interests, attempt to reach a just and equitable solution
-                satisfactory to both parties. If they do not reach such solution
-                within a period of 60 days, then, upon notice by either party to
-                the other, all disputes, claims, questions, or disagreements
-                shall be finally settled by arbitration administered by the
-                Arbitration Association chosen by Kuddos in accordance with the
-                provisions of its commercial arbitration rules.
+                W przypadku sporu, roszczenia, pytania lub różnicy zdań
+                wynikających z niniejszej Umowy, związanych z nią lub z jej
+                naruszeniem, strony dołożą wszelkich starań, aby je rozwiązać. W
+                tym celu będą konsultować się i negocjować w dobrej wierze oraz,
+                uwzględniając wzajemne interesy, dążyć do sprawiedliwego i
+                słusznego rozwiązania satysfakcjonującego obie strony. Jeśli nie
+                osiągną takiego rozwiązania w ciągu 60 dni, po powiadomieniu
+                jednej strony przez drugą wszelkie spory, roszczenia, pytania i
+                różnice zdań zostaną ostatecznie rozstrzygnięte w arbitrażu
+                prowadzonym przez stowarzyszenie arbitrażowe wybrane przez
+                Kuddos, zgodnie z jego regulaminem arbitrażu handlowego.
               </p>
             </div>
             <div class="legal-section">
-              <h2 id="section-12">Termination</h2>
-
-              <h5 class="h5-sm">User-Initiated Termination:</h5>
+              <h2 id="section-12">Zakończenie korzystania z usług</h2>
+              <h5 class="h5-sm">
+                Zakończenie korzystania z usług z inicjatywy użytkownika:
+              </h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">You can terminate</span> your account
-                    at any time by sending a mail to the app’s support mail.
-                    Upon termination, you will no longer have access to any
-                    parts of our service that require an account.
+                    Możesz zamknąć konto w dowolnym momencie, wysyłając
+                    wiadomość na adres e-mail pomocy technicznej aplikacji. Po
+                    zamknięciu konta utracisz dostęp do tych części usługi,
+                    które wymagają konta.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Kuddos-Initiated Termination:</h5>
+              <h5 class="h5-sm">
+                Zakończenie korzystania z usług z inicjatywy Kuddos:
+              </h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We may terminate or</span> suspend
-                    your access to the app without prior notice or liability,
-                    for any reason including, but not limited to, a breach of
-                    these Terms.
+                    Możemy zakończyć lub zawiesić Twój dostęp do aplikacji bez
+                    wcześniejszego powiadomienia i bez odpowiedzialności z tego
+                    tytułu, z dowolnego powodu, w tym między innymi w przypadku
+                    naruszenia niniejszego Regulaminu.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">While Kuddos may terminate</span>
-                    access at any time without prior notice, we strive to
-                    provide a reasonable explanation post-termination,
-                    especially in cases of suspected breach of terms.
+                    Choć Kuddos może zakończyć dostęp w dowolnym momencie bez
+                    wcześniejszego powiadomienia, staramy się przekazać
+                    uzasadnione wyjaśnienie po jego zakończeniu, zwłaszcza w
+                    przypadku podejrzenia naruszenia warunków.
                   </p>
                 </li>
               </ul>
               <p class="p-lg">
-                <span class="txt-500">Upon termination of your account</span>,
-                your right to use our services will immediately cease. All data
-                associated with your account will be deleted within 90 days of
-                closure, except as retained in accordance with our data
-                retention policy necessary for our legitimate business purposes,
-                legal or regulatory compliance.
+                Po zamknięciu konta Twoje prawo do korzystania z usług wygasa
+                natychmiast. Wszystkie dane powiązane z kontem zostaną usunięte
+                w ciągu 90 dni od jego zamknięcia, z wyjątkiem danych
+                zachowywanych zgodnie z naszą polityką przechowywania danych,
+                niezbędnych do realizacji uzasadnionych celów biznesowych lub
+                spełnienia wymogów prawnych i regulacyjnych.
               </p>
             </div>
             <div class="legal-section">
-              <h2 id="section-13">Disclaimers and Limitations of Liability</h2>
-
-              <h5 class="h5-sm">General Disclaimers:</h5>
+              <h2 id="section-13">
+                Wyłączenia i ograniczenia odpowiedzialności
+              </h2>
+              <h5 class="h5-sm">Ogólne wyłączenia odpowiedzialności:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">The services are provided</span> on an
-                    "as is" and "as available" basis without any warranties of
-                    any kind, whether express or implied, including but not
-                    limited to implied warranties of merchantability, fitness
-                    for a particular purpose, or non-infringement.
+                    Usługi są świadczone w stanie „takim, w jakim są” i „w miarę
+                    dostępności”, bez jakichkolwiek gwarancji, wyraźnych lub
+                    dorozumianych, w tym między innymi dorozumianych gwarancji
+                    przydatności handlowej, przydatności do określonego celu lub
+                    nienaruszania praw.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos is not responsible</span> for
-                    any harm, whether physical, emotional, or psychological,
-                    that may arise from your use of the app or your interactions
-                    with other users.
+                    Kuddos nie ponosi odpowiedzialności za szkody fizyczne,
+                    emocjonalne lub psychiczne, które mogą wyniknąć z
+                    korzystania z aplikacji lub kontaktów z innymi
+                    użytkownikami.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Security and Data Integrity:</h5>
+              <h5 class="h5-sm">Bezpieczeństwo i integralność danych:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We employ security measures</span>
-                    such as end-to-end encryption to protect the privacy and
-                    integrity of your communications. However, no method of
-                    transmission over the Internet or method of electronic
-                    storage is completely secure, and we cannot guarantee
-                    absolute security.
+                    Stosujemy środki bezpieczeństwa, takie jak szyfrowanie
+                    end-to-end, aby chronić prywatność i integralność Twojej
+                    komunikacji. Żadna metoda przesyłania danych przez Internet
+                    ani przechowywania ich elektronicznie nie jest jednak
+                    całkowicie bezpieczna i nie możemy zagwarantować absolutnego
+                    bezpieczeństwa.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-14">Changes to Terms and Conditions</h2>
-
-              <h5 class="h5-sm">General Disclaimers:</h5>
+              <h2 id="section-14">Zmiany regulaminu</h2>
+              <h5 class="h5-sm">Ogólne wyłączenia odpowiedzialności:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We reserve</span> the right to modify
-                    these terms at any time.
+                    Zastrzegamy sobie prawo do zmiany tych warunków w dowolnym
+                    momencie.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We will notify you </span> of any
-                    changes by posting the new terms on the app and via email.
-                    Your continued use of the app after such changes constitutes
-                    your agreement to the new terms.
+                    Poinformujemy Cię o zmianach, publikując nowe warunki w
+                    aplikacji oraz przesyłając je e-mailem. Dalsze korzystanie z
+                    aplikacji po takich zmianach oznacza zgodę na nowe warunki.
                   </p>
                 </li>
               </ul>
@@ -752,8 +740,8 @@
                 <div class="col-md-12">
                   <div class="more-questions text-center mt-40">
                     <h5 class="h5-sm">
-                      <span class="flaticon-check"></span> If you have any
-                      questions about these Terms and Conditions,
+                      <span class="flaticon-check"></span> Jeśli masz pytania
+                      dotyczące tego Regulaminu,
                       <a class="skyblue-color" href="mailto:support@kuddos.me"
                         >support@kuddos.me</a
                       >
@@ -762,7 +750,7 @@
                 </div>
               </div>
             </div>
-            <a class="text-link" href="#main">Back to top ↑</a>
+            <a class="text-link" href="#main">Wróć na górę ↑</a>
           </article>
         </div>
       </section>
@@ -770,7 +758,7 @@
     <footer class="site-footer">
       <div class="shell">
         <div class="footer-top">
-          <a aria-label="Kuddos home" class="brand" href="/"
+          <a aria-label="Strona główna Kuddos" class="brand" href="/pl/"
             ><img
               alt=""
               height="36"
@@ -778,19 +766,20 @@
               width="36"
             /><span>kuddos<span class="brand-dot">.</span></span></a
           >
-          <p>A little support. A little magic.</p>
+          <p>Trochę wsparcia. Trochę magii.</p>
           <a href="mailto:support@kuddos.me"
-            >Say hello <span aria-hidden="true">↗</span></a
+            >Napisz do nas <span aria-hidden="true">↗</span></a
           >
         </div>
         <div class="footer-links">
           <span>© <span id="year">2026</span> Kuddos</span>
-          <nav aria-label="Legal and support">
-            <a href="/contact/">Contact</a><a href="/privacy/">Privacy</a
-            ><a href="/terms/">Terms</a
-            ><a href="/delete-account/">Delete account</a>
+          <nav aria-label="Informacje prawne i pomoc">
+            <a href="/pl/contact/">Kontakt</a
+            ><a href="/pl/privacy/">Prywatność</a
+            ><a href="/pl/terms/">Regulamin</a
+            ><a href="/pl/delete-account/">Usuń konto</a>
           </nav>
-          <nav aria-label="Social media">
+          <nav aria-label="Media społecznościowe">
             <a
               href="https://www.instagram.com/kuddos.me/"
               rel="noopener"
@@ -805,8 +794,8 @@
           </nav>
         </div>
         <p class="wellness-note">
-          A space for everyday wellbeing and peer support. Kuddos does not
-          replace professional mental health care.
+          Przestrzeń dla codziennego dobrostanu i wzajemnego wsparcia. Kuddos
+          nie zastępuje profesjonalnej opieki w zakresie zdrowia psychicznego.
         </p>
       </div>
     </footer>

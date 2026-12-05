@@ -1,25 +1,42 @@
 <!doctype html>
-<html lang="en">
+
+<html lang="pl">
   <head>
+    <script>
+      location.replace("/pl/contact/" + location.search + location.hash);
+    </script>
+    <noscript
+      ><meta content="0; url=/pl/contact/" http-equiv="refresh"
+    /></noscript>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#080d23" />
-    <title>Contact — Kuddos</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#080d23" name="theme-color" />
+    <title>Kontakt — Kuddos</title>
     <meta
+      content="Pytania, uwagi lub pomoc z kontem? Skontaktuj się z zespołem Kuddos."
       name="description"
-      content="Questions, feedback, or account help? Get in touch with the Kuddos team."
     />
-    <link rel="canonical" href="https://kuddos.me/contact/" />
-    <link rel="icon" type="image/webp" href="/images/kuddos/app-icon.webp" />
-    <link rel="stylesheet" href="/css/kuddos.css" />
-    <link rel="stylesheet" href="/css/kuddos-pages.css" />
-    <script src="/js/site.js" defer></script>
+    <link href="https://kuddos.me/pl/contact/" rel="canonical" />
+    <link href="/images/kuddos/app-icon.webp" rel="icon" type="image/webp" />
+    <link href="/css/kuddos.css" rel="stylesheet" />
+    <link href="/css/kuddos-pages.css" rel="stylesheet" />
+    <script defer="" src="/js/site.js"></script>
+
+    <link href="https://kuddos.me/pl/contact/" hreflang="pl" rel="alternate" />
+    <link href="https://kuddos.me/en/contact/" hreflang="en" rel="alternate" />
+    <link
+      href="https://kuddos.me/pl/contact/"
+      hreflang="x-default"
+      rel="alternate"
+    />
+    <meta content="pl_PL" property="og:locale" />
+    <meta content="en_US" property="og:locale:alternate" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
     <header class="site-header">
-      <nav aria-label="Main navigation" class="nav shell">
-        <a aria-label="Kuddos home" class="brand" href="/"
+      <nav aria-label="Nawigacja główna" class="nav shell">
+        <a aria-label="Strona główna Kuddos" class="brand" href="/pl/"
           ><img
             alt=""
             height="40"
@@ -36,25 +53,44 @@
           Menu <span aria-hidden="true">☰</span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="/#community">Find your people</a
-          ><a href="/#toolkit">Find your calm</a
-          ><a href="/#accountability">Accountability</a
-          ><a href="/#missions">Missions</a>
+          <a href="/pl/#community">Znajdź swoich ludzi</a
+          ><a href="/pl/#toolkit">Znajdź spokój</a
+          ><a href="/pl/#accountability">Partner do działania</a
+          ><a href="/pl/#missions">Misje</a>
         </div>
-        <a class="button button-gold nav-download" href="/#download"
-          >Get Kuddos <span aria-hidden="true">↗</span></a
+        <a class="button button-gold nav-download" href="/pl/#download"
+          >Pobierz Kuddos <span aria-hidden="true">↗</span></a
         >
+
+        <div aria-label="Język strony" class="language-switch" role="group">
+          <a
+            aria-label="English"
+            data-language="en"
+            href="/en/contact/"
+            hreflang="en"
+            lang="en"
+            >EN</a
+          ><a
+            aria-current="true"
+            aria-label="Polski"
+            data-language="pl"
+            href="/pl/contact/"
+            hreflang="pl"
+            lang="pl"
+            >PL</a
+          >
+        </div>
       </nav>
     </header>
     <main id="main">
       <section class="page-hero contact-hero">
         <div class="shell">
-          <a class="back-link" href="/">← Back to our little world</a>
-          <p class="eyebrow">KUDDOS / SAY HELLO</p>
-          <h1>We’re here<br />to <em>help.</em></h1>
+          <a class="back-link" href="/pl/">← Wróć do naszego małego świata</a>
+          <p class="eyebrow">KUDDOS / NAPISZ DO NAS</p>
+          <h1>Jesteśmy tu,<br />by <em>pomóc.</em></h1>
           <p class="contact-lead">
-            Questions, feedback, or account help?<br />Send us an email — our
-            team reads every message.
+            Pytania, uwagi lub pomoc z kontem?<br />Napisz do nas — nasz zespół
+            czyta każdą wiadomość.
           </p>
         </div>
       </section>
@@ -62,41 +98,43 @@
         <div class="shell contact-grid">
           <article class="contact-card">
             <img
+              alt=""
+              height="80"
+              loading="lazy"
               src="/images/kuddos/letter.webp"
               width="80"
-              height="80"
-              alt=""
-              loading="lazy"
             />
-            <p class="eyebrow">A NOTE AWAY</p>
-            <h2>Let’s talk.</h2>
+            <p class="eyebrow">WYSTARCZY WIADOMOŚĆ</p>
+            <h2>Porozmawiajmy.</h2>
             <p>
-              Tell us what’s on your mind. Whether you need a hand with the app
-              or have an idea to share, we’d love to hear from you.
+              Powiedz, co Ci chodzi po głowie. Potrzebujesz pomocy z aplikacją
+              albo chcesz podzielić się pomysłem? Chętnie Cię wysłuchamy.
             </p>
             <a
               class="contact-email"
               href="mailto:support@kuddos.me?subject=Kuddos%20support"
               >support@kuddos.me <span aria-hidden="true">↗</span></a
-            ><span class="contact-email-note">Opens your email app</span>
+            ><span class="contact-email-note">Otwiera aplikację pocztową</span>
           </article>
           <div class="contact-resources">
-            <p class="eyebrow">A LITTLE DIRECTION</p>
-            <h2>Looking for<br /><em>something specific?</em></h2>
-            <a href="/privacy/"
+            <p class="eyebrow">MAŁA PODPOWIEDŹ</p>
+            <h2>Szukasz<br /><em>czegoś konkretnego?</em></h2>
+            <a href="/pl/privacy/"
               ><span
-                ><strong>Privacy Policy</strong
-                ><small>Our policy on data and your choices</small></span
+                ><strong>Polityka prywatności</strong
+                ><small
+                  >Nasze zasady dotyczące danych i Twoich możliwości</small
+                ></span
               ><span aria-hidden="true">↗</span></a
-            ><a href="/terms/"
+            ><a href="/pl/terms/"
               ><span
-                ><strong>Terms & Conditions</strong
-                ><small>The terms for using Kuddos</small></span
+                ><strong>Regulamin</strong
+                ><small>Zasady korzystania z Kuddos</small></span
               ><span aria-hidden="true">↗</span></a
-            ><a href="/delete-account/"
+            ><a href="/pl/delete-account/"
               ><span
-                ><strong>Account deletion</strong
-                ><small>How to request deletion of your account</small></span
+                ><strong>Usunięcie konta</strong
+                ><small>Jak poprosić o usunięcie konta</small></span
               ><span aria-hidden="true">↗</span></a
             >
           </div>
@@ -106,7 +144,7 @@
     <footer class="site-footer">
       <div class="shell">
         <div class="footer-top">
-          <a aria-label="Kuddos home" class="brand" href="/"
+          <a aria-label="Strona główna Kuddos" class="brand" href="/pl/"
             ><img
               alt=""
               height="36"
@@ -114,19 +152,20 @@
               width="36"
             /><span>kuddos<span class="brand-dot">.</span></span></a
           >
-          <p>A little support. A little magic.</p>
+          <p>Trochę wsparcia. Trochę magii.</p>
           <a href="mailto:support@kuddos.me"
-            >Say hello <span aria-hidden="true">↗</span></a
+            >Napisz do nas <span aria-hidden="true">↗</span></a
           >
         </div>
         <div class="footer-links">
           <span>© <span id="year">2026</span> Kuddos</span>
-          <nav aria-label="Legal and support">
-            <a href="/contact/">Contact</a><a href="/privacy/">Privacy</a
-            ><a href="/terms/">Terms</a
-            ><a href="/delete-account/">Delete account</a>
+          <nav aria-label="Informacje prawne i pomoc">
+            <a href="/pl/contact/">Kontakt</a
+            ><a href="/pl/privacy/">Prywatność</a
+            ><a href="/pl/terms/">Regulamin</a
+            ><a href="/pl/delete-account/">Usuń konto</a>
           </nav>
-          <nav aria-label="Social media">
+          <nav aria-label="Media społecznościowe">
             <a
               href="https://www.instagram.com/kuddos.me/"
               rel="noopener"
@@ -141,8 +180,8 @@
           </nav>
         </div>
         <p class="wellness-note">
-          A space for everyday wellbeing and peer support. Kuddos does not
-          replace professional mental health care.
+          Przestrzeń dla codziennego dobrostanu i wzajemnego wsparcia. Kuddos
+          nie zastępuje profesjonalnej opieki w zakresie zdrowia psychicznego.
         </p>
       </div>
     </footer>

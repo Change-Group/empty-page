@@ -1,25 +1,42 @@
 <!doctype html>
-<html lang="en">
+
+<html lang="pl">
   <head>
+    <script>
+      location.replace("/pl/privacy/" + location.search + location.hash);
+    </script>
+    <noscript
+      ><meta content="0; url=/pl/privacy/" http-equiv="refresh"
+    /></noscript>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#080d23" />
-    <title>Privacy Policy — Kuddos</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#080d23" name="theme-color" />
+    <title>Polityka prywatności — Kuddos</title>
     <meta
+      content="Przeczytaj Politykę prywatności Kuddos oraz informacje o danych, zgodzie i swoich możliwościach."
       name="description"
-      content="Read the Kuddos Privacy Policy and information about data, consent, and your choices."
     />
-    <link rel="canonical" href="https://kuddos.me/privacy/" />
-    <link rel="icon" type="image/webp" href="/images/kuddos/app-icon.webp" />
-    <link rel="stylesheet" href="/css/kuddos.css" />
-    <link rel="stylesheet" href="/css/kuddos-pages.css" />
-    <script src="/js/site.js" defer></script>
+    <link href="https://kuddos.me/pl/privacy/" rel="canonical" />
+    <link href="/images/kuddos/app-icon.webp" rel="icon" type="image/webp" />
+    <link href="/css/kuddos.css" rel="stylesheet" />
+    <link href="/css/kuddos-pages.css" rel="stylesheet" />
+    <script defer="" src="/js/site.js"></script>
+
+    <link href="https://kuddos.me/pl/privacy/" hreflang="pl" rel="alternate" />
+    <link href="https://kuddos.me/en/privacy/" hreflang="en" rel="alternate" />
+    <link
+      href="https://kuddos.me/pl/privacy/"
+      hreflang="x-default"
+      rel="alternate"
+    />
+    <meta content="pl_PL" property="og:locale" />
+    <meta content="en_US" property="og:locale:alternate" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
     <header class="site-header">
-      <nav aria-label="Main navigation" class="nav shell">
-        <a aria-label="Kuddos home" class="brand" href="/"
+      <nav aria-label="Nawigacja główna" class="nav shell">
+        <a aria-label="Strona główna Kuddos" class="brand" href="/pl/"
           ><img
             alt=""
             height="40"
@@ -36,152 +53,165 @@
           Menu <span aria-hidden="true">☰</span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="/#community">Find your people</a
-          ><a href="/#toolkit">Find your calm</a
-          ><a href="/#accountability">Accountability</a
-          ><a href="/#missions">Missions</a>
+          <a href="/pl/#community">Znajdź swoich ludzi</a
+          ><a href="/pl/#toolkit">Znajdź spokój</a
+          ><a href="/pl/#accountability">Partner do działania</a
+          ><a href="/pl/#missions">Misje</a>
         </div>
-        <a class="button button-gold nav-download" href="/#download"
-          >Get Kuddos <span aria-hidden="true">↗</span></a
+        <a class="button button-gold nav-download" href="/pl/#download"
+          >Pobierz Kuddos <span aria-hidden="true">↗</span></a
         >
+
+        <div aria-label="Język strony" class="language-switch" role="group">
+          <a
+            aria-label="English"
+            data-language="en"
+            href="/en/privacy/"
+            hreflang="en"
+            lang="en"
+            >EN</a
+          ><a
+            aria-current="true"
+            aria-label="Polski"
+            data-language="pl"
+            href="/pl/privacy/"
+            hreflang="pl"
+            lang="pl"
+            >PL</a
+          >
+        </div>
       </nav>
     </header>
     <main id="main">
       <section class="page-hero">
         <div class="shell">
-          <a class="back-link" href="/">← Back to our little world</a>
-          <p class="eyebrow">KUDDOS / PRIVACY</p>
-          <h1>Privacy Policy</h1>
-          <p class="page-date">Last Modified: April 25, 2024</p>
+          <a class="back-link" href="/pl/">← Wróć do naszego małego świata</a>
+          <p class="eyebrow">KUDDOS / PRYWATNOŚĆ</p>
+          <h1>Polityka prywatności</h1>
+          <p class="page-date">Ostatnia aktualizacja: 25 kwietnia 2024 r.</p>
         </div>
       </section>
       <section class="legal-main section-light">
         <div class="shell legal-layout">
           <aside class="legal-sidebar">
-            <p class="eyebrow">ON THIS PAGE</p>
-            <nav aria-label="Table of contents">
-              <a href="#section-1">Information Collection</a
-              ><a href="#section-2">Consent and Opt-In Mechanisms</a
-              ><a href="#section-3">Types of Information Collected</a
-              ><a href="#section-4">Data Collection Methods</a
-              ><a href="#section-5">Use of Cookies and Tracking Technologies</a
-              ><a href="#section-6">Use of Information</a
-              ><a href="#section-7">Data Retention Policy</a
-              ><a href="#section-8">Information Sharing and Disclosure</a
-              ><a href="#section-9">Information Sharing and Disclosure</a
-              ><a href="#section-10">Geographical Location</a
-              ><a href="#section-11">Arbitration and Dispute Resolution</a
-              ><a href="#section-12">Termination</a
-              ><a href="#section-13">Disclaimers and Limitations of Liability</a
-              ><a href="#section-14">Changes to Terms and Conditions</a>
+            <p class="eyebrow">NA TEJ STRONIE</p>
+            <nav aria-label="Spis treści">
+              <a href="#section-1">Zbieranie informacji</a
+              ><a href="#section-2">Zgoda i mechanizmy jej udzielania</a
+              ><a href="#section-3">Rodzaje zbieranych informacji</a
+              ><a href="#section-4">Metody zbierania danych</a
+              ><a href="#section-5">Pliki cookie i technologie śledzące</a
+              ><a href="#section-6">Wykorzystanie informacji</a
+              ><a href="#section-7">Zasady przechowywania danych</a
+              ><a href="#section-8">Udostępnianie i ujawnianie informacji</a
+              ><a href="#section-9">Udostępnianie i ujawnianie informacji</a
+              ><a href="#section-10">Lokalizacja geograficzna</a
+              ><a href="#section-11">Arbitraż i rozstrzyganie sporów</a
+              ><a href="#section-12">Zakończenie korzystania z usług</a
+              ><a href="#section-13"
+                >Wyłączenia i ograniczenia odpowiedzialności</a
+              ><a href="#section-14">Zmiany regulaminu</a>
             </nav>
-            <a class="text-link" href="/contact/">Questions? Get in touch ↗</a>
+            <a class="text-link" href="/pl/contact/"
+              >Masz pytania? Napisz do nas ↗</a
+            >
           </aside>
-          <article class="legal-copy" aria-label="Privacy Policy">
+          <article aria-label="Polityka prywatności" class="legal-copy">
             <div class="legal-section">
               <p class="p-lg">
-                Welcome to <span class="txt-700">Kuddos</span>. We are a
-                dedicated platform for enhancing the mental well-being of its
-                users. Our mission is to support you with personalised mental
-                health guidance, tailored to your individual preferences and
-                behavioural patterns. As we navigate the complexities of digital
-                privacy, our commitment to safeguarding your personal
-                information remains a top priority. This Privacy Policy is
-                designed to transparently outline how we collect, use, share,
-                and protect your data.
+                Witamy w Kuddos. Nasza platforma służy poprawie dobrostanu
+                psychicznego użytkowników. Naszą misją jest wspieranie Cię
+                spersonalizowanymi wskazówkami dotyczącymi zdrowia psychicznego,
+                dostosowanymi do Twoich preferencji i wzorców zachowań. W
+                złożonym świecie prywatności cyfrowej ochrona Twoich danych
+                osobowych pozostaje naszym priorytetem. Niniejsza Polityka
+                prywatności jasno opisuje, jak zbieramy, wykorzystujemy,
+                udostępniamy i chronimy Twoje dane.
               </p>
-
               <p class="p-lg">
-                <span class="txt-500">Changes to this policy</span> will be
-                communicated through your registered email and prominently
-                displayed on our website. If you agree to the revised terms, you
-                may continue using our services as usual. If you disagree with
-                the changes, you have the option to discontinue use of our
-                services and delete your account before the new terms take
-                effect.
+                O zmianach tej polityki poinformujemy Cię na adres e-mail podany
+                przy rejestracji oraz w widocznym miejscu na naszej stronie
+                internetowej. Jeśli zaakceptujesz zmienione warunki, możesz
+                nadal korzystać z usług jak dotychczas. Jeśli nie zgadzasz się
+                ze zmianami, możesz zaprzestać korzystania z usług i usunąć
+                konto przed wejściem nowych warunków w życie.
               </p>
-
               <p class="p-lg">
-                <span class="txt-500">By using our services</span>, you consent
-                to our data collection, use, and sharing practices as described
-                in this Privacy Policy. You have the right to withdraw your
-                consent at any time.
+                Korzystając z naszych usług, wyrażasz zgodę na zbieranie,
+                wykorzystywanie i udostępnianie danych zgodnie z opisem w
+                niniejszej Polityce prywatności. Masz prawo wycofać zgodę w
+                dowolnym momencie.
               </p>
             </div>
             <div class="legal-section">
-              <h2 id="section-1">Information Collection</h2>
-
+              <h2 id="section-1">Zbieranie informacji</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Our mission is to provide you</span>
-                    with customised mental health guidance, shaped to align with
-                    your unique preferences and behavioural patterns. As we
-                    traverse the intricate landscape of digital privacy, our
-                    dedication to protecting your personal information stands at
-                    the forefront of our priorities. This Privacy Policy is
-                    crafted to clearly illustrate how we collect, use, share,
-                    and safeguard your data, ensuring transparency and trust in
-                    every interaction with our platform.
+                    Naszą misją jest zapewnianie Ci spersonalizowanych wskazówek
+                    dotyczących zdrowia psychicznego, dostosowanych do Twoich
+                    indywidualnych preferencji i wzorców zachowań. W złożonym
+                    świecie prywatności cyfrowej ochrona Twoich danych osobowych
+                    jest jednym z naszych najważniejszych priorytetów. Niniejsza
+                    Polityka prywatności jasno opisuje, jak zbieramy,
+                    wykorzystujemy, udostępniamy i zabezpieczamy Twoje dane, aby
+                    zapewnić przejrzystość i zaufanie w każdym kontakcie z naszą
+                    platformą.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-2">Consent and Opt-In Mechanisms</h2>
-
+              <h2 id="section-2">Zgoda i mechanizmy jej udzielania</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500"
-                      >We prioritise transparent and informed</span
-                    >
-                    consent practices to ensure you fully understand and control
-                    how your personal data is used. We employ explicit opt-in
-                    mechanisms to gather your consent, adhering to the highest
-                    standards of data protection and user privacy:
+                    Stawiamy na przejrzyste i świadome wyrażanie zgody, aby
+                    zapewnić Ci pełne zrozumienie i kontrolę nad sposobem
+                    wykorzystywania Twoich danych osobowych. Stosujemy
+                    mechanizmy wymagające wyraźnego wyrażenia zgody,
+                    przestrzegając najwyższych standardów ochrony danych i
+                    prywatności użytkowników:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We require your active</span>
-                        confirmation before processing your personal data. This
-                        is typically achieved through clear, unambiguous
-                        checkbox options that you must select to indicate your
-                        consent. This ensures that consent is freely given,
-                        specific, informed, and unambiguous, as required by data
-                        protection laws.
+                        Przed rozpoczęciem przetwarzania danych osobowych
+                        wymagamy Twojego aktywnego potwierdzenia. Zazwyczaj
+                        odbywa się to przez zaznaczenie jasnych i jednoznacznych
+                        pól wyboru oznaczających zgodę. Zapewnia to, że zgoda
+                        jest dobrowolna, konkretna, świadoma i jednoznaczna,
+                        zgodnie z wymogami przepisów o ochronie danych.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">For sensitive data</span>, such as
-                        health-related information, we employ enhanced consent
-                        procedures. You will be presented with specific details
-                        about the type of data collected, the purposes of its
-                        processing, and how it will be used, before you choose
-                        to give your consent.
+                        W przypadku danych wrażliwych, takich jak informacje
+                        dotyczące zdrowia, stosujemy rozszerzone procedury
+                        uzyskiwania zgody. Zanim zdecydujesz się jej udzielić,
+                        przedstawimy Ci szczegółowe informacje o rodzaju
+                        zbieranych danych, celach ich przetwarzania i sposobie
+                        ich wykorzystania.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We provide granular choices</span>
-                        about the types of data you agree to provide and the
-                        specific purposes you authorise. This approach allows
-                        you to control the scope of consent and to limit how
-                        certain data is used, such as for direct marketing or
-                        third-party sharing.
+                        Umożliwiamy osobne wybory dotyczące rodzajów danych,
+                        które zgadzasz się przekazać, oraz konkretnych celów, na
+                        które zezwalasz. Pozwala Ci to kontrolować zakres zgody
+                        i ograniczać wykorzystanie niektórych danych, na
+                        przykład do marketingu bezpośredniego lub udostępniania
+                        podmiotom trzecim.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We periodically review</span> and
-                        refresh consent to ensure that it remains relevant and
-                        up to date with any changes in our services or
-                        regulatory requirements. You will be notified and asked
-                        to renew your consent if significant changes occur that
-                        affect the nature of the processing or the type of data
-                        collected.
+                        Okresowo weryfikujemy i odnawiamy zgody, aby pozostawały
+                        aktualne w związku ze zmianami naszych usług lub wymogów
+                        prawnych. Jeśli nastąpią istotne zmiany wpływające na
+                        charakter przetwarzania lub rodzaj zbieranych danych,
+                        poinformujemy Cię o nich i poprosimy o ponowne wyrażenie
+                        zgody.
                       </p>
                     </li>
                   </ul>
@@ -189,62 +219,52 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-3">Types of Information Collected</h2>
-
+              <h2 id="section-3">Rodzaje zbieranych informacji</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">To effectively support</span> your
-                    journey towards mental well-being, we meticulously gather
-                    various types of information:
+                    Aby skutecznie wspierać Cię w dbaniu o dobrostan psychiczny,
+                    starannie zbieramy różne rodzaje informacji:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >Personal Identification Information:</span
-                        >
-                        This includes essential details such as your name, date
-                        of birth, and email address, which help us personalise
-                        your experience.
+                        Dane identyfikacyjne: obejmują podstawowe informacje,
+                        takie jak imię i nazwisko, data urodzenia i adres
+                        e-mail, które pomagają nam personalizować Twoje
+                        doświadczenia.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">Location Information:</span> We
-                        collect your geographical information to provide
-                        services and \ suggestions that are relevant to your
-                        locale, enhancing the personalization and relevance of
-                        our offerings.
+                        Informacje o lokalizacji: zbieramy informacje o Twoim
+                        położeniu geograficznym, aby dostarczać usługi i
+                        sugestie odpowiednie dla Twojej okolicy, zwiększając
+                        personalizację i trafność naszej oferty.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >Mental and Emotional Health Information:</span
-                        >
-                        Understanding your psychological state is pivotal in
-                        customising our services to meet your specific mental
-                        health needs.
+                        Informacje o zdrowiu psychicznym i emocjonalnym:
+                        zrozumienie Twojego stanu psychicznego ma kluczowe
+                        znaczenie dla dostosowania naszych usług do Twoich
+                        konkretnych potrzeb w zakresie zdrowia psychicznego.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >Interest and Behavioral Data:</span
-                        >
-                        We gather data regarding your interests and behavioural
-                        patterns to better comprehend and cater to your
-                        preferences, ensuring our services are as relevant and
-                        effective as possible.
+                        Dane o zainteresowaniach i zachowaniach: zbieramy
+                        informacje o Twoich zainteresowaniach i wzorcach
+                        zachowań, aby lepiej rozumieć Twoje preferencje i na nie
+                        odpowiadać, zapewniając możliwie trafne i skuteczne
+                        usługi.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">Usage Data:</span> Insights into
-                        how you interact with our app are crucial for us; they
-                        help in refining its functionality and enhancing overall
-                        user friendliness.
+                        Dane o użytkowaniu: informacje o sposobie korzystania z
+                        aplikacji są dla nas bardzo ważne; pomagają nam
+                        udoskonalać jej funkcjonalność i ogólną łatwość obsługi.
                       </p>
                     </li>
                   </ul>
@@ -252,63 +272,55 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-4">Data Collection Methods</h2>
-
+              <h2 id="section-4">Metody zbierania danych</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Our collection methods</span> are
-                    meticulously designed to uphold the highest standards of
-                    data protection:
+                    Nasze metody zbierania danych zostały starannie opracowane,
+                    aby zapewnić najwyższe standardy ochrony danych:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We gather information</span> that
-                        you directly provide during the registration process and
-                        through your interactions with our services. This
-                        includes any personal details, preferences, and feedback
-                        you share with us.
+                        Zbieramy informacje, które przekazujesz bezpośrednio
+                        podczas rejestracji oraz korzystania z naszych usług.
+                        Obejmuje to wszelkie dane osobowe, preferencje i opinie,
+                        którymi się z nami dzielisz.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >We shall collect Instagram and TikTok</span
-                        >
-                        usernames as text fields, which are optional, solely for
-                        the purpose of redirecting users to their respective
-                        social media profiles. Only the usernames shall be
-                        collected, without any additional information.
+                        Zbieramy nazwy użytkowników Instagrama i TikToka w
+                        opcjonalnych polach tekstowych wyłącznie w celu
+                        przekierowania użytkowników do odpowiednich profili w
+                        mediach społecznościowych. Zbieramy tylko nazwy
+                        użytkowników, bez dodatkowych informacji.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We employ technologies</span> such
-                        as cookies and tracking tools to improve your
-                        experience. These tools help us remember your
-                        preferences, analyse your usage patterns, and gather
-                        comprehensive statistics on how you interact with our
-                        app.
+                        Korzystamy z technologii takich jak pliki cookie i
+                        narzędzia śledzące, aby poprawiać Twoje doświadczenia.
+                        Pomagają nam one zapamiętywać preferencje, analizować
+                        wzorce użytkowania i gromadzić kompleksowe statystyki
+                        dotyczące sposobu korzystania z aplikacji.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">With your permission</span>, we
-                        collect location data to provide services that are
-                        tailored to your surroundings, ensuring that our
-                        offerings are relevant and customised to your local
-                        context.
+                        Za Twoją zgodą zbieramy dane o lokalizacji, aby
+                        świadczyć usługi dostosowane do Twojego otoczenia oraz
+                        zapewniać ofertę odpowiednią do lokalnego kontekstu.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">To augment our services</span> and
-                        provide you with a richer experience, we collaborate
-                        with trusted third-party services. We collect
-                        information through these partnerships only with your
-                        consent, ensuring that your data is handled with care
-                        and respect for your privacy
+                        Aby rozwijać nasze usługi i zapewniać Ci bogatsze
+                        doświadczenia, współpracujemy z zaufanymi usługodawcami
+                        zewnętrznymi. Informacje za pośrednictwem tych
+                        partnerstw zbieramy wyłącznie za Twoją zgodą,
+                        zapewniając staranne postępowanie z danymi i
+                        poszanowanie prywatności.
                       </p>
                     </li>
                   </ul>
@@ -316,37 +328,31 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-5">Use of Cookies and Tracking Technologies</h2>
-
+              <h2 id="section-5">Pliki cookie i technologie śledzące</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Our app uses cookies</span> and
-                    similar tracking technologies to track the activity on our
-                    services and hold certain information. Cookies used by our
-                    app include:
+                    Nasza aplikacja wykorzystuje pliki cookie i podobne
+                    technologie śledzące do monitorowania aktywności w naszych
+                    usługach i przechowywania określonych informacji. Stosowane
+                    pliki cookie obejmują:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >Session Cookies to operate our service.</span
-                        >
+                        Sesyjne pliki cookie służące do działania usługi.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >Preference Cookies to remember your preferences and
-                          various settings.</span
-                        >
+                        Pliki cookie preferencji służące do zapamiętywania
+                        Twoich preferencji i różnych ustawień.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >Security Cookies for security purposes.</span
-                        >
+                        Pliki cookie bezpieczeństwa służące do zapewnienia
+                        bezpieczeństwa.
                       </p>
                     </li>
                   </ul>
@@ -354,56 +360,55 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-6">Use of Information</h2>
-
+              <h2 id="section-6">Wykorzystanie informacji</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">The information we collect</span> is
-                    vital for delivering personalised mental health support
-                    tailored specifically to your needs:
+                    Zbierane informacje są niezbędne do zapewniania
+                    spersonalizowanego wsparcia w zakresie zdrowia psychicznego,
+                    dostosowanego do Twoich potrzeb:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">Personalised Support Plans:</span>
-                        We utilise the comprehensive data you provide to create
-                        customised support plans that directly address your
-                        mental health requirements. Each plan is crafted to
-                        reflect your unique circumstances and goals, ensuring
-                        that the support you receive is both effective and
-                        personally relevant.
+                        Spersonalizowane plany wsparcia: wykorzystujemy
+                        przekazane przez Ciebie kompleksowe dane do tworzenia
+                        indywidualnych planów wsparcia odpowiadających
+                        bezpośrednio Twoim potrzebom w zakresie zdrowia
+                        psychicznego. Każdy plan uwzględnia Twoją wyjątkową
+                        sytuację i cele, aby otrzymywane wsparcie było skuteczne
+                        i osobiście dopasowane.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">Location-Based Services:</span> We
-                        use your geographic data to offer localised content and
-                        services, ensuring that what you receive is relevant to
-                        your immediate environment. This approach helps in
-                        providing timely and context-specific support, enhancing
-                        the effectiveness of our interventions.
+                        Usługi oparte na lokalizacji: wykorzystujemy dane
+                        geograficzne do oferowania lokalnych treści i usług, tak
+                        aby odpowiadały Twojemu najbliższemu otoczeniu. Pomaga
+                        to zapewniać wsparcie we właściwym czasie i kontekście,
+                        zwiększając skuteczność naszych działań.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">Interest-Based Services:</span> We
-                        actively collect and analyse information related to your
-                        interests and behaviour patterns. This enables us to
-                        craft interventions and content that are more engaging
-                        and responsive to your personal preferences, thereby
-                        improving the impact and relevance of our support.
+                        Usługi oparte na zainteresowaniach: aktywnie zbieramy i
+                        analizujemy informacje o Twoich zainteresowaniach i
+                        wzorcach zachowań. Pozwala nam to tworzyć działania i
+                        treści, które bardziej angażują i odpowiadają Twoim
+                        preferencjom, zwiększając znaczenie i skuteczność
+                        naszego wsparcia.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">Enhanced User Experience:</span>,
-                        We continually refine our app based on how you interact
-                        with it. Your usage data helps us identify areas for
-                        improvement, drive innovation, and ensure that our app
-                        remains intuitive, user-friendly, and aligned with your
-                        needs. This ongoing process of enhancement helps us
-                        deliver a seamless and supportive digital experience.
+                        Lepsze doświadczenie użytkownika: stale udoskonalamy
+                        aplikację na podstawie sposobu, w jaki z niej
+                        korzystasz. Dane o użytkowaniu pomagają nam wskazywać
+                        obszary wymagające poprawy, wprowadzać innowacje i
+                        zapewniać, że aplikacja pozostaje intuicyjna, przyjazna
+                        i dostosowana do Twoich potrzeb. Ten ciągły proces
+                        ulepszania pozwala nam zapewniać płynne i wspierające
+                        doświadczenie cyfrowe.
                       </p>
                     </li>
                   </ul>
@@ -411,111 +416,101 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-7">Data Retention Policy</h2>
-
+              <h2 id="section-7">Zasady przechowywania danych</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">We are committed</span> to retaining
-                    your personal data only for as long as is necessary to
-                    fulfil the specific purposes for which it was originally
-                    collected. Our retention periods are carefully determined
-                    based on the nature of the data, the reasons for collecting
-                    the data, and the pertinent legal or operational retention
-                    needs.
+                    Zobowiązujemy się przechowywać dane osobowe tylko tak długo,
+                    jak jest to niezbędne do realizacji konkretnych celów, w
+                    których zostały pierwotnie zebrane. Okresy przechowywania
+                    ustalamy starannie, uwzględniając charakter danych, powody
+                    ich zbierania oraz odpowiednie potrzeby prawne lub
+                    operacyjne.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Your personal data</span> is kept to
-                    provide you with the requested services, comply with legal
-                    obligations, resolve disputes, and enforce our agreements.
-                    This ensures that we have sufficient information to support
-                    any follow-up questions or issues and to comply with legal
-                    requirements.
+                    Twoje dane osobowe przechowujemy w celu świadczenia
+                    zamówionych usług, wypełniania obowiązków prawnych,
+                    rozstrzygania sporów i egzekwowania umów. Zapewnia to
+                    wystarczające informacje do obsługi późniejszych pytań lub
+                    problemów oraz spełniania wymogów prawnych.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500"
-                      >We retain your account information</span
-                    >
-                    as long as your account remains active. Should you choose to
-                    deactivate your account, we maintain your account data for
-                    an additional period of [specify period] to facilitate easy
-                    account reactivation at your request. After this period,
-                    your data will be anonymized or securely deleted unless
-                    further retention is required by law.
+                    Przechowujemy informacje o Twoim koncie tak długo, jak
+                    pozostaje ono aktywne. Jeśli zdecydujesz się dezaktywować
+                    konto, zachowujemy jego dane przez dodatkowy okres [określić
+                    okres], aby umożliwić łatwe ponowne uruchomienie konta na
+                    Twoją prośbę. Po tym okresie dane zostaną zanonimizowane lub
+                    bezpiecznie usunięte, chyba że prawo wymaga ich dalszego
+                    przechowywania.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Transactional data </span> related to
-                    financial transactions, contracts, and other agreements are
-                    retained until the completion of the transaction, in
-                    accordance with accounting laws and practices.
+                    Dane transakcyjne dotyczące transakcji finansowych, umów i
+                    innych porozumień przechowujemy do zakończenia transakcji,
+                    zgodnie z przepisami i praktykami rachunkowymi.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">For data that</span> falls under legal
-                    or regulatory duties to retain data for a fixed period (for
-                    example, tax-related information), we retain these records
-                    for the period stipulated by the relevant laws.
+                    Jeśli dane podlegają prawnemu lub regulacyjnemu obowiązkowi
+                    przechowywania przez określony czas, na przykład informacje
+                    podatkowe, przechowujemy je przez okres wskazany w
+                    odpowiednich przepisach.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">Our data retention</span> protocols
-                    include regular reviews of the data we hold. If data is no
-                    longer necessary for any purpose and is not required by law
-                    to be retained, it is securely deleted or anonymized. This
-                    policy supports our commitment to handle data responsibly
-                    and to minimise data storage.
+                    Nasze procedury przechowywania obejmują regularne przeglądy
+                    posiadanych danych. Jeśli dane nie są już potrzebne do
+                    żadnego celu i prawo nie wymaga ich przechowywania, są
+                    bezpiecznie usuwane lub anonimizowane. Zasada ta wspiera
+                    nasze zobowiązanie do odpowiedzialnego postępowania z danymi
+                    i ograniczania ich przechowywania.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-8">Information Sharing and Disclosure</h2>
-
+              <h2 id="section-8">Udostępnianie i ujawnianie informacji</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">We are committed to</span> sharing and
-                    disclosing your information responsibly and with the highest
-                    ethical standards:
+                    Zobowiązujemy się udostępniać i ujawniać Twoje informacje
+                    odpowiedzialnie i zgodnie z najwyższymi standardami
+                    etycznymi:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We prioritise your</span> privacy
-                        by ensuring that your explicit consent is obtained
-                        before any of your data is shared. We believe in
-                        empowering you to make informed decisions about how your
-                        information is used.
+                        Stawiamy Twoją prywatność na pierwszym miejscu,
+                        uzyskując wyraźną zgodę przed udostępnieniem
+                        jakichkolwiek Twoich danych. Chcemy umożliwiać Ci
+                        podejmowanie świadomych decyzji o sposobie wykorzystania
+                        informacji.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">With your authorization</span>, we
-                        share relevant data with healthcare providers to offer
-                        you integrated and comprehensive care. This
-                        collaborative approach ensures that the mental health
-                        support you receive is consistent with any other care
-                        you may be undergoing, providing a holistic treatment
-                        experience.
+                        Za Twoim upoważnieniem udostępniamy odpowiednie dane
+                        podmiotom świadczącym opiekę zdrowotną, aby zapewnić Ci
+                        zintegrowaną i kompleksową opiekę. Takie podejście
+                        gwarantuje spójność otrzymywanego wsparcia w zakresie
+                        zdrowia psychicznego z inną opieką, z której możesz
+                        korzystać, zapewniając całościowe podejście do leczenia.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >We disclose your information</span
-                        >
-                        only when legally required to do so and strive to
-                        minimise the data shared to what is necessary under the
-                        law. Our commitment is to protect your privacy while
-                        complying with legal demands.
+                        Ujawniamy Twoje informacje tylko wtedy, gdy jest to
+                        wymagane prawem, i dążymy do ograniczania udostępnianych
+                        danych do zakresu niezbędnego zgodnie z prawem.
+                        Zobowiązujemy się chronić prywatność przy jednoczesnym
+                        przestrzeganiu wymogów prawnych.
                       </p>
                     </li>
                   </ul>
@@ -523,45 +518,41 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-9">Information Sharing and Disclosure</h2>
-
+              <h2 id="section-9">Udostępnianie i ujawnianie informacji</h2>
               <ul class="simple-list">
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">We are committed to</span> sharing and
-                    disclosing your information responsibly and with the highest
-                    ethical standards:
+                    Zobowiązujemy się udostępniać i ujawniać Twoje informacje
+                    odpowiedzialnie i zgodnie z najwyższymi standardami
+                    etycznymi:
                   </p>
                   <ul class="simple-list">
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">We prioritise your</span> privacy
-                        by ensuring that your explicit consent is obtained
-                        before any of your data is shared. We believe in
-                        empowering you to make informed decisions about how your
-                        information is used.
+                        Stawiamy Twoją prywatność na pierwszym miejscu,
+                        uzyskując wyraźną zgodę przed udostępnieniem
+                        jakichkolwiek Twoich danych. Chcemy umożliwiać Ci
+                        podejmowanie świadomych decyzji o sposobie wykorzystania
+                        informacji.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500">With your authorization</span>, we
-                        share relevant data with healthcare providers to offer
-                        you integrated and comprehensive care. This
-                        collaborative approach ensures that the mental health
-                        support you receive is consistent with any other care
-                        you may be undergoing, providing a holistic treatment
-                        experience.
+                        Za Twoim upoważnieniem udostępniamy odpowiednie dane
+                        podmiotom świadczącym opiekę zdrowotną, aby zapewnić Ci
+                        zintegrowaną i kompleksową opiekę. Takie podejście
+                        gwarantuje spójność otrzymywanego wsparcia w zakresie
+                        zdrowia psychicznego z inną opieką, z której możesz
+                        korzystać, zapewniając całościowe podejście do leczenia.
                       </p>
                     </li>
                     <li class="list-item">
                       <p class="p-lg">
-                        <span class="txt-500"
-                          >We disclose your information</span
-                        >
-                        only when legally required to do so and strive to
-                        minimise the data shared to what is necessary under the
-                        law. Our commitment is to protect your privacy while
-                        complying with legal demands.
+                        Ujawniamy Twoje informacje tylko wtedy, gdy jest to
+                        wymagane prawem, i dążymy do ograniczania udostępnianych
+                        danych do zakresu niezbędnego zgodnie z prawem.
+                        Zobowiązujemy się chronić prywatność przy jednoczesnym
+                        przestrzeganiu wymogów prawnych.
                       </p>
                     </li>
                   </ul>
@@ -569,163 +560,159 @@
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-10">Geographical Location</h2>
-
+              <h2 id="section-10">Lokalizacja geograficzna</h2>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500"> Our services offer</span> features
-                    that make use of geographical location data to enhance user
-                    experience and service functionality. For features such as
-                    connecting with nearby users, geographical location is
-                    essential.
+                    Nasze usługi oferują funkcje wykorzystujące dane o
+                    lokalizacji geograficznej w celu poprawy doświadczeń
+                    użytkownika i funkcjonalności usługi. Lokalizacja jest
+                    niezbędna w przypadku takich funkcji jak nawiązywanie
+                    kontaktu z użytkownikami w pobliżu.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">
-                      To utilise these location-based</span
-                    >
-                    features, you must consent to and enable location services
-                    on your device via the device settings. When you enable
-                    location services, you allow us to collect and use your
-                    location data to provide and improve these features.
+                    Aby korzystać z tych funkcji, musisz wyrazić zgodę i włączyć
+                    usługi lokalizacyjne w ustawieniach urządzenia. Włączenie
+                    usług lokalizacyjnych pozwala nam zbierać i wykorzystywać
+                    dane o Twoim położeniu do udostępniania i ulepszania tych
+                    funkcji.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500"> Please be aware that</span> if you
-                    choose not to allow access to your location data, you will
-                    still be able to use the app, but you will not have access
-                    to certain features that require location information. This
-                    limitation may affect the overall functionality and
-                    experience of the app.
+                    Jeśli nie zezwolisz na dostęp do danych o lokalizacji, nadal
+                    możesz korzystać z aplikacji, ale nie będziesz mieć dostępu
+                    do niektórych funkcji wymagających tych informacji.
+                    Ograniczenie to może wpływać na ogólną funkcjonalność i
+                    doświadczenie korzystania z aplikacji.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500"> By using our services</span>, you
-                    agree to the collection and use of your location information
-                    as outlined above and acknowledge that denying such
-                    permissions may limit the service's functionality.
+                    Korzystając z naszych usług, zgadzasz się na zbieranie i
+                    wykorzystywanie informacji o lokalizacji zgodnie z powyższym
+                    opisem oraz przyjmujesz do wiadomości, że odmowa takich
+                    uprawnień może ograniczyć funkcjonalność usługi.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-11">Arbitration and Dispute Resolution</h2>
+              <h2 id="section-11">Arbitraż i rozstrzyganie sporów</h2>
               <p class="p-lg">
-                <span class="txt-500"> In the event of any dispute</span>,
-                claim, question, or disagreement arising from or related to this
-                Agreement or the breach thereof, the parties hereto shall use
-                their best efforts to settle the dispute, claim, question, or
-                disagreement. To this effect, they shall consult and negotiate
-                with each other in good faith and, recognizing their mutual
-                interests, attempt to reach a just and equitable solution
-                satisfactory to both parties. If they do not reach such solution
-                within a period of 60 days, then, upon notice by either party to
-                the other, all disputes, claims, questions, or disagreements
-                shall be finally settled by arbitration administered by the
-                Arbitration Association chosen by Kuddos in accordance with the
-                provisions of its commercial arbitration rules.
+                W przypadku sporu, roszczenia, pytania lub różnicy zdań
+                wynikających z niniejszej Umowy, związanych z nią lub z jej
+                naruszeniem, strony dołożą wszelkich starań, aby je rozwiązać. W
+                tym celu będą konsultować się i negocjować w dobrej wierze oraz,
+                uwzględniając wzajemne interesy, dążyć do sprawiedliwego i
+                słusznego rozwiązania satysfakcjonującego obie strony. Jeśli nie
+                osiągną takiego rozwiązania w ciągu 60 dni, po powiadomieniu
+                jednej strony przez drugą wszelkie spory, roszczenia, pytania i
+                różnice zdań zostaną ostatecznie rozstrzygnięte w arbitrażu
+                prowadzonym przez stowarzyszenie arbitrażowe wybrane przez
+                Kuddos, zgodnie z jego regulaminem arbitrażu handlowego.
               </p>
             </div>
             <div class="legal-section">
-              <h2 id="section-12">Termination</h2>
-
-              <h5 class="h5-sm">User-Initiated Termination:</h5>
+              <h2 id="section-12">Zakończenie korzystania z usług</h2>
+              <h5 class="h5-sm">
+                Zakończenie korzystania z usług z inicjatywy użytkownika:
+              </h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">You can terminate</span> your account
-                    at any time by sending a mail to the app’s support mail.
-                    Upon termination, you will no longer have access to any
-                    parts of our service that require an account.
+                    Możesz zamknąć konto w dowolnym momencie, wysyłając
+                    wiadomość na adres e-mail pomocy technicznej aplikacji. Po
+                    zamknięciu konta utracisz dostęp do tych części usługi,
+                    które wymagają konta.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Kuddos-Initiated Termination:</h5>
+              <h5 class="h5-sm">
+                Zakończenie korzystania z usług z inicjatywy Kuddos:
+              </h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We may terminate or</span> suspend
-                    your access to the app without prior notice or liability,
-                    for any reason including, but not limited to, a breach of
-                    these Terms.
+                    Możemy zakończyć lub zawiesić Twój dostęp do aplikacji bez
+                    wcześniejszego powiadomienia i bez odpowiedzialności z tego
+                    tytułu, z dowolnego powodu, w tym między innymi w przypadku
+                    naruszenia niniejszego Regulaminu.
                   </p>
                 </li>
                 <li class="list-item">
                   <p class="p-lg">
-                    <span class="txt-500">While Kuddos may terminate</span>
-                    access at any time without prior notice, we strive to
-                    provide a reasonable explanation post-termination,
-                    especially in cases of suspected breach of terms.
+                    Choć Kuddos może zakończyć dostęp w dowolnym momencie bez
+                    wcześniejszego powiadomienia, staramy się przekazać
+                    uzasadnione wyjaśnienie po jego zakończeniu, zwłaszcza w
+                    przypadku podejrzenia naruszenia warunków.
                   </p>
                 </li>
               </ul>
               <p class="p-lg">
-                <span class="txt-500">Upon termination of your account</span>,
-                your right to use our services will immediately cease. All data
-                associated with your account will be deleted within 90 days of
-                closure, except as retained in accordance with our data
-                retention policy necessary for our legitimate business purposes,
-                legal or regulatory compliance.
+                Po zamknięciu konta Twoje prawo do korzystania z usług wygasa
+                natychmiast. Wszystkie dane powiązane z kontem zostaną usunięte
+                w ciągu 90 dni od jego zamknięcia, z wyjątkiem danych
+                zachowywanych zgodnie z naszą polityką przechowywania danych,
+                niezbędnych do realizacji uzasadnionych celów biznesowych lub
+                spełnienia wymogów prawnych i regulacyjnych.
               </p>
             </div>
             <div class="legal-section">
-              <h2 id="section-13">Disclaimers and Limitations of Liability</h2>
-
-              <h5 class="h5-sm">General Disclaimers:</h5>
+              <h2 id="section-13">
+                Wyłączenia i ograniczenia odpowiedzialności
+              </h2>
+              <h5 class="h5-sm">Ogólne wyłączenia odpowiedzialności:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">The services are provided</span> on an
-                    "as is" and "as available" basis without any warranties of
-                    any kind, whether express or implied, including but not
-                    limited to implied warranties of merchantability, fitness
-                    for a particular purpose, or non-infringement.
+                    Usługi są świadczone w stanie „takim, w jakim są” i „w miarę
+                    dostępności”, bez jakichkolwiek gwarancji, wyraźnych lub
+                    dorozumianych, w tym między innymi dorozumianych gwarancji
+                    przydatności handlowej, przydatności do określonego celu lub
+                    nienaruszania praw.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">Kuddos is not responsible</span> for
-                    any harm, whether physical, emotional, or psychological,
-                    that may arise from your use of the app or your interactions
-                    with other users.
+                    Kuddos nie ponosi odpowiedzialności za szkody fizyczne,
+                    emocjonalne lub psychiczne, które mogą wyniknąć z
+                    korzystania z aplikacji lub kontaktów z innymi
+                    użytkownikami.
                   </p>
                 </li>
               </ul>
-              <h5 class="h5-sm">Security and Data Integrity:</h5>
+              <h5 class="h5-sm">Bezpieczeństwo i integralność danych:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We employ security measures</span>
-                    such as end-to-end encryption to protect the privacy and
-                    integrity of your communications. However, no method of
-                    transmission over the Internet or method of electronic
-                    storage is completely secure, and we cannot guarantee
-                    absolute security.
+                    Stosujemy środki bezpieczeństwa, takie jak szyfrowanie
+                    end-to-end, aby chronić prywatność i integralność Twojej
+                    komunikacji. Żadna metoda przesyłania danych przez Internet
+                    ani przechowywania ich elektronicznie nie jest jednak
+                    całkowicie bezpieczna i nie możemy zagwarantować absolutnego
+                    bezpieczeństwa.
                   </p>
                 </li>
               </ul>
             </div>
             <div class="legal-section">
-              <h2 id="section-14">Changes to Terms and Conditions</h2>
-
-              <h5 class="h5-sm">General Disclaimers:</h5>
+              <h2 id="section-14">Zmiany regulaminu</h2>
+              <h5 class="h5-sm">Ogólne wyłączenia odpowiedzialności:</h5>
               <ul class="simple-list">
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We reserve</span> the right to modify
-                    these terms at any time.
+                    Zastrzegamy sobie prawo do zmiany tych warunków w dowolnym
+                    momencie.
                   </p>
                 </li>
                 <li class="list-item mt-5">
                   <p class="p-lg">
-                    <span class="txt-500">We will notify you </span> of any
-                    changes by posting the new terms on the app and via email.
-                    Your continued use of the app after such changes constitutes
-                    your agreement to the new terms.
+                    Poinformujemy Cię o zmianach, publikując nowe warunki w
+                    aplikacji oraz przesyłając je e-mailem. Dalsze korzystanie z
+                    aplikacji po takich zmianach oznacza zgodę na nowe warunki.
                   </p>
                 </li>
               </ul>
@@ -733,8 +720,8 @@
                 <div class="col-md-12">
                   <div class="more-questions text-center mt-40">
                     <h5 class="h5-sm">
-                      <span class="flaticon-check"></span> If you have any
-                      questions about these Privacy Policies,
+                      <span class="flaticon-check"></span> Jeśli masz pytania
+                      dotyczące tej Polityki prywatności,
                       <a class="skyblue-color" href="mailto:support@kuddos.me"
                         >support@kuddos.me</a
                       >
@@ -743,7 +730,7 @@
                 </div>
               </div>
             </div>
-            <a class="text-link" href="#main">Back to top ↑</a>
+            <a class="text-link" href="#main">Wróć na górę ↑</a>
           </article>
         </div>
       </section>
@@ -751,7 +738,7 @@
     <footer class="site-footer">
       <div class="shell">
         <div class="footer-top">
-          <a aria-label="Kuddos home" class="brand" href="/"
+          <a aria-label="Strona główna Kuddos" class="brand" href="/pl/"
             ><img
               alt=""
               height="36"
@@ -759,19 +746,20 @@
               width="36"
             /><span>kuddos<span class="brand-dot">.</span></span></a
           >
-          <p>A little support. A little magic.</p>
+          <p>Trochę wsparcia. Trochę magii.</p>
           <a href="mailto:support@kuddos.me"
-            >Say hello <span aria-hidden="true">↗</span></a
+            >Napisz do nas <span aria-hidden="true">↗</span></a
           >
         </div>
         <div class="footer-links">
           <span>© <span id="year">2026</span> Kuddos</span>
-          <nav aria-label="Legal and support">
-            <a href="/contact/">Contact</a><a href="/privacy/">Privacy</a
-            ><a href="/terms/">Terms</a
-            ><a href="/delete-account/">Delete account</a>
+          <nav aria-label="Informacje prawne i pomoc">
+            <a href="/pl/contact/">Kontakt</a
+            ><a href="/pl/privacy/">Prywatność</a
+            ><a href="/pl/terms/">Regulamin</a
+            ><a href="/pl/delete-account/">Usuń konto</a>
           </nav>
-          <nav aria-label="Social media">
+          <nav aria-label="Media społecznościowe">
             <a
               href="https://www.instagram.com/kuddos.me/"
               rel="noopener"
@@ -786,8 +774,8 @@
           </nav>
         </div>
         <p class="wellness-note">
-          A space for everyday wellbeing and peer support. Kuddos does not
-          replace professional mental health care.
+          Przestrzeń dla codziennego dobrostanu i wzajemnego wsparcia. Kuddos
+          nie zastępuje profesjonalnej opieki w zakresie zdrowia psychicznego.
         </p>
       </div>
     </footer>

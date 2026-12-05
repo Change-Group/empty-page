@@ -131,7 +131,7 @@
 }
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 90px;
   align-items: center;
 }
@@ -280,4 +280,56 @@
   .contact-resources h2 {
     font-size: 40px;
   }
+}
+
+.account-deletion-layout {
+  max-width: 860px;
+}
+.account-deletion-layout .legal-copy ol {
+  padding-left: 24px;
+}
+.account-deletion-layout .legal-copy li {
+  margin-bottom: 18px;
+  line-height: 1.65;
+}
+.account-deletion-layout .legal-copy li > strong:first-child {
+  display: block;
+  margin-bottom: 7px;
+}
+.account-deletion-layout figure {
+  margin: 24px 0;
+}
+.account-deletion-layout figure img {
+  max-width: min(100%, 420px);
+  height: auto;
+  margin: auto;
+  border-radius: 16px;
+}
+html[lang="pl"] .page-hero h1 {
+  overflow-wrap: anywhere;
+}
+
+.contact-grid > * {
+  min-width: 0;
+}
+.contact-resources a > span:first-child {
+  min-width: 0;
+}
+.contact-resources small {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html[lang="pl"] .contact-card h2 {
+    font-size: clamp(32px, 8.5vw, 46px);
+  }
+  html[lang="pl"] .contact-resources h2 {
+    font-size: clamp(36px, 9.5vw, 48px);
+  }
+}
+
+html[lang="pl"] .contact-card h2 {
+  font-size: clamp(32px, 3.8vw, 48px);
 }

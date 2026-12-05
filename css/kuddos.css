@@ -2467,3 +2467,166 @@ summary:focus-visible {
     padding: 48px 20px 24px;
   }
 }
+
+/* Language choices stay visible even when the section links collapse. */
+.language-switch {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid #c9a45c60;
+  border-radius: 999px;
+  background: #10172e;
+}
+.language-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 36px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: #d4d3db;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.language-switch a[aria-current="true"] {
+  background: var(--gold);
+  color: var(--night);
+}
+.language-switch a:hover {
+  color: var(--gold);
+}
+.language-switch a[aria-current="true"]:hover {
+  color: var(--night);
+}
+.nav {
+  gap: 20px;
+}
+.nav-links {
+  gap: 22px;
+  white-space: nowrap;
+}
+.nav-download {
+  white-space: nowrap;
+}
+html[lang="pl"] .hero h1 {
+  font-size: clamp(62px, 6.7vw, 100px);
+}
+html[lang="pl"] .partner-tabs button {
+  font-size: 12px;
+}
+html[lang="pl"] .hero-note {
+  flex-wrap: wrap;
+}
+html[lang="pl"] .partner-poster-heading h3 {
+  font-size: 46px;
+}
+html[lang="pl"] .mission-poster-heading h3 {
+  font-size: 48px;
+}
+html[lang="pl"] .partner-bubble {
+  font-size: 16px;
+}
+html[lang="pl"] .preview-caption {
+  font-size: 16px;
+}
+@media (max-width: 1250px) {
+  .nav-download {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  .nav {
+    height: 72px;
+    gap: 14px;
+  }
+  .language-switch {
+    margin-left: auto;
+    order: 2;
+  }
+  .menu-toggle {
+    display: block;
+    margin-left: 0;
+    order: 3;
+    padding: 8px 0 8px 6px;
+    font-size: 16px;
+  }
+  .menu-toggle span {
+    margin-left: 5px;
+    font-size: 19px;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    padding: 16px 24px 22px;
+    background: #0c122a;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 15px 20px #0003;
+  }
+  .nav-links.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .nav-links a {
+    font-size: 19px;
+    padding: 12px 0;
+    width: 100%;
+  }
+}
+@media (max-width: 720px) {
+  html[lang="pl"] .hero h1 {
+    font-size: clamp(51px, 12vw, 80px);
+  }
+  html[lang="pl"] .partner-poster-heading h3 {
+    font-size: 44px;
+  }
+  html[lang="pl"] .mission-poster-heading h3 {
+    font-size: 44px;
+  }
+  html[lang="pl"] .room-caption {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+@media (max-width: 380px) {
+  .nav {
+    gap: 9px;
+  }
+  .nav .brand {
+    font-size: 25px;
+    gap: 5px;
+  }
+  .nav .brand img {
+    width: 28px;
+    height: 28px;
+  }
+  .language-switch a {
+    min-width: 32px;
+    padding: 4px 6px;
+  }
+  html[lang="pl"] .partner-tabs button {
+    font-size: 10px;
+  }
+  html[lang="pl"] .partner-bubble {
+    font-size: 14px;
+  }
+}
+
+/* Pausing ambient motion must never hide newly opened content. */
+.motion-paused .partner-panel,
+.motion-paused .island-dialog[open] {
+  animation: none;
+}
+@media (max-width: 380px) {
+  html[lang="pl"] .partner-room {
+    height: 600px;
+  }
+}
