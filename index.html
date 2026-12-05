@@ -625,16 +625,18 @@
                 class="mission-island island-next"
                 type="button"
                 data-island="2"
+                aria-haspopup="dialog"
+                aria-controls="island-dialog"
                 aria-pressed="false"
                 aria-describedby="mission-detail"
               >
                 <img
-                  src="images/kuddos/mission-island-2.webp"
-                  width="765"
-                  height="518"
-                  alt="A dragon guarding a glowing golden orb on a floating island"
+                  src="images/kuddos/mission-island-locked.webp"
+                  width="1024"
+                  height="1024"
+                  alt="A mysterious locked stone gate surrounded by glowing violet runes"
                   loading="lazy"
-                /><span>03 <strong>New horizons</strong></span>
+                /><span>03 <strong>Beyond the gate</strong></span>
               </button>
               <button
                 class="mission-island island-current is-active"
@@ -723,6 +725,37 @@
           </div>
         </div>
       </section>
+
+      <dialog
+        class="island-dialog"
+        id="island-dialog"
+        aria-labelledby="island-dialog-title"
+        aria-describedby="island-dialog-description"
+      >
+        <button
+          class="island-dialog-close"
+          type="button"
+          aria-label="Close island preview"
+          autofocus
+        >
+          ×
+        </button>
+        <span class="island-rune" aria-hidden="true">✧</span>
+        <p class="eyebrow">UNEXPLORED TERRITORY</p>
+        <h2 id="island-dialog-title">
+          Something stirs<br /><em>beyond the gate…</em>
+        </h2>
+        <p id="island-dialog-description">
+          The runes are glowing. The path is waiting. What lies beyond? Begin
+          your missions in Kuddos and discover it, one small step at a time.
+        </p>
+        <a class="button button-gold" href="#download" data-island-download
+          >Download Kuddos to explore <span aria-hidden="true">↗</span></a
+        >
+        <span class="island-dialog-note"
+          >Your next adventure is waiting in the app.</span
+        >
+      </dialog>
 
       <section class="inside section-dark" aria-labelledby="inside-title">
         <div class="shell">

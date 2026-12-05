@@ -118,10 +118,31 @@
       "A daily task gives you a place to begin. Come back and keep your journey moving.",
     ],
     [
-      "There’s more of your world to discover.",
-      "Complete tasks and unlock new islands as your mission grows. Keep the little wins coming.",
+      "Something stirs beyond the gate…",
+      "A new world is waiting to be unlocked. Download Kuddos and begin your missions to discover what lies beyond.",
     ],
   ];
+  const islandDialog = document.querySelector("#island-dialog");
+  islandDialog
+    .querySelector(".island-dialog-close")
+    .addEventListener("click", () => islandDialog.close());
+  islandDialog
+    .querySelector("[data-island-download]")
+    .addEventListener("click", () => islandDialog.close());
+  islandDialog.addEventListener("click", (event) => {
+    if (event.target !== islandDialog) return;
+    const bounds = islandDialog.getBoundingClientRect();
+    if (
+      event.clientX < bounds.left ||
+      event.clientX > bounds.right ||
+      event.clientY < bounds.top ||
+      event.clientY > bounds.bottom
+    )
+      islandDialog.close();
+  });
+  islandDialog.addEventListener("close", () =>
+    document.body.classList.remove("dialog-open"),
+  );
   const islands = [...document.querySelectorAll("[data-island]")];
   islands.forEach((button) =>
     button.addEventListener("click", () => {
@@ -132,6 +153,10 @@
       const [title, body] = islandCopy[Number(button.dataset.island)];
       document.querySelector(".mission-detail strong").textContent = title;
       document.querySelector(".mission-detail p").textContent = body;
+      if (button.dataset.island === "2") {
+        islandDialog.showModal();
+        document.body.classList.add("dialog-open");
+      }
     }),
   );
 
