@@ -41,6 +41,7 @@
       crossorigin
     />
     <link rel="stylesheet" href="css/kuddos.css" />
+    <script src="js/site.js" defer></script>
     <script src="js/kuddos.js" defer></script>
   </head>
   <body>
@@ -66,7 +67,8 @@
         <div class="nav-links" id="nav-links">
           <a href="#community">Find your people</a
           ><a href="#toolkit">Find your calm</a
-          ><a href="#missions">Your journey</a><a href="#faq">FAQs</a>
+          ><a href="#accountability">Accountability</a
+          ><a href="#missions">Missions</a>
         </div>
         <a class="button button-gold nav-download" href="#download"
           >Get Kuddos <span aria-hidden="true">↗</span></a
@@ -414,70 +416,310 @@
 
       <section
         class="journey section-light"
-        id="missions"
-        aria-labelledby="journey-title"
+        id="accountability"
+        aria-labelledby="partner-title"
       >
         <div class="shell journey-grid">
           <div class="section-copy reveal">
-            <p class="eyebrow">03 / YOUR OWN LITTLE ADVENTURE</p>
-            <h2 id="journey-title">
-              Big feelings.<br /><em>Small, doable steps.</em>
+            <p class="eyebrow">03 / YOUR ACCOUNTABILITY PARTNER</p>
+            <h2 id="partner-title">
+              A little nudge.<br /><em>Someone in your corner.</em>
             </h2>
             <p>
-              You don’t need to have a perfect day to make progress. Check in
-              with yourself, try a daily task, and find a little joy along the
-              way.
+              Big plans are easier to begin with a little company. Connect with
+              an accountability partner, decide how you’ll support each other,
+              and turn “I’ll do it later” into a small step together.
             </p>
             <ol class="journey-steps">
               <li>
                 <span>01</span>
                 <div>
-                  <h3>Start where you are</h3>
-                  <p>Check in with your mood and choose what matters today.</p>
+                  <h3>Make a plan that feels like you</h3>
+                  <p>
+                    Choose shared goals and a check-in rhythm. Let your partner
+                    know what kind of encouragement helps.
+                  </p>
                 </div>
               </li>
               <li>
                 <span>02</span>
                 <div>
-                  <h3>Make one small move</h3>
-                  <p>A moment of focus, a journal entry, or a walk outside.</p>
+                  <h3>Find your focus, together</h3>
+                  <p>
+                    Invite your partner to a timed focus session. A shared
+                    intention, a little company, and room to get started.
+                  </p>
                 </div>
               </li>
               <li>
                 <span>03</span>
                 <div>
-                  <h3>Give yourself some Kuddos</h3>
+                  <h3>Keep showing up for each other</h3>
                   <p>
-                    Build your streak, collect little wins, and keep growing.
+                    Chat, share a check-in, and celebrate completed tasks. Small
+                    wins feel good when someone notices.
                   </p>
                 </div>
               </li>
             </ol>
             <a class="text-link" href="#download"
-              >Begin your journey <span aria-hidden="true">↗</span></a
+              >Find your accountability partner
+              <span aria-hidden="true">↗</span></a
             >
           </div>
-          <div class="wizard-scene reveal">
-            <div class="wizard-scene-inner">
-              <p class="scene-overline">EVERY SMALL STEP IS A LITTLE MAGIC</p>
+          <div class="partner-preview reveal">
+            <div class="partner-poster-heading">
+              <span class="eyebrow">A LITTLE BETTER, TOGETHER</span>
+              <h3>Your goals.<br /><em>Your person.</em></h3>
+            </div>
+            <div class="partner-room">
+              <div class="partner-room-top">
+                <span class="partner-status" aria-hidden="true"></span
+                ><span>Your shared space</span
+                ><img
+                  src="images/kuddos/letter.webp"
+                  width="28"
+                  height="28"
+                  alt=""
+                />
+              </div>
+              <div
+                class="partner-tabs"
+                role="group"
+                aria-label="Explore accountability partner features"
+              >
+                <button
+                  type="button"
+                  data-partner-tab="checkin"
+                  aria-pressed="false"
+                  aria-controls="partner-checkin"
+                >
+                  Check in</button
+                ><button
+                  type="button"
+                  data-partner-tab="focus"
+                  class="is-active"
+                  aria-pressed="true"
+                  aria-controls="partner-focus"
+                >
+                  Focus together</button
+                ><button
+                  type="button"
+                  data-partner-tab="tasks"
+                  aria-pressed="false"
+                  aria-controls="partner-tasks"
+                >
+                  Shared tasks
+                </button>
+              </div>
+              <div class="partner-panel" id="partner-focus">
+                <div class="focus-dial">
+                  <div class="focus-dial-orbit" aria-hidden="true"></div>
+                  <span class="dial-label">A MOMENT OF FOCUS</span
+                  ><strong>20:00</strong
+                  ><span class="dial-caption">YOU + YOUR PARTNER</span>
+                </div>
+                <p class="partner-bubble">
+                  “Twenty minutes. Let’s start together.”
+                </p>
+              </div>
+              <div class="partner-panel" id="partner-checkin" hidden>
+                <p class="chat-preview-label">A LITTLE CHECK-IN</p>
+                <p class="partner-bubble incoming">How’s your day going?</p>
+                <p class="partner-bubble outgoing">
+                  A little overwhelmed. Trying one small thing.
+                </p>
+                <p class="partner-bubble incoming">I’m here. We’ve got this.</p>
+                <div class="checkin-stamp">
+                  A little support goes a long way.
+                </div>
+              </div>
+              <div class="partner-panel" id="partner-tasks" hidden>
+                <div class="shared-tasks">
+                  <img
+                    src="images/kuddos/task-scroll.webp"
+                    width="48"
+                    height="48"
+                    alt=""
+                  />
+                  <h4>Small wins, shared.</h4>
+                  <ul>
+                    <li>
+                      <span aria-hidden="true">✓</span>Take a walk
+                      <small>Done</small>
+                    </li>
+                    <li>
+                      <span aria-hidden="true">✓</span>Write a few lines
+                      <small>Done</small>
+                    </li>
+                    <li>
+                      <span aria-hidden="true">○</span>Make time to focus
+                      <small>Next up</small>
+                    </li>
+                  </ul>
+                  <p>Every little step counts.</p>
+                </div>
+              </div>
               <img
-                class="wizard"
+                class="wizard partner-wizard"
                 src="images/kuddos/wizard-still.webp"
                 data-animated="images/kuddos/wizard-animated.avif"
                 data-still="images/kuddos/wizard-still.webp"
-                width="480"
-                height="480"
-                alt="Kuddos’ friendly wizard companion"
+                width="436"
+                height="740"
+                alt="Your friendly Kuddos wizard"
                 loading="lazy"
               />
-              <div class="wizard-message">
-                <span aria-hidden="true">✦</span>
+              <span class="partner-preview-caption"
+                >ILLUSTRATIVE PARTNER ROOM · EXPLORE THE TABS</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="mission-section section-dark"
+        id="missions"
+        aria-labelledby="missions-title"
+      >
+        <div class="shell mission-grid">
+          <div class="mission-poster reveal">
+            <div class="mission-poster-heading">
+              <p class="eyebrow">YOUR NEXT CHAPTER STARTS SMALL</p>
+              <h3>Small steps.<br /><em>New horizons.</em></h3>
+            </div>
+            <div
+              class="mission-map"
+              role="group"
+              aria-label="Interactive mission map preview"
+            >
+              <video
+                class="mission-water"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="images/kuddos/mission-ocean.webp"
+                data-motion-video="images/kuddos/mission-ocean.mp4"
+                aria-hidden="true"
+                tabindex="-1"
+              ></video>
+              <div class="map-shade" aria-hidden="true"></div>
+              <svg
+                class="island-path"
+                viewBox="0 0 500 570"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path
+                  class="path-glow"
+                  d="M310 445 C410 365 70 385 165 280 S390 205 310 120"
+                />
+                <path
+                  class="path-dots"
+                  d="M310 445 C410 365 70 385 165 280 S390 205 310 120"
+                />
+              </svg>
+              <button
+                class="mission-island island-next"
+                type="button"
+                data-island="2"
+                aria-pressed="false"
+                aria-describedby="mission-detail"
+              >
+                <img
+                  src="images/kuddos/mission-island-2.webp"
+                  width="765"
+                  height="518"
+                  alt="A dragon guarding a glowing golden orb on a floating island"
+                  loading="lazy"
+                /><span>03 <strong>New horizons</strong></span>
+              </button>
+              <button
+                class="mission-island island-current is-active"
+                type="button"
+                data-island="1"
+                aria-pressed="true"
+                aria-describedby="mission-detail"
+              >
+                <img
+                  src="images/kuddos/mission-island-1.webp"
+                  width="754"
+                  height="539"
+                  alt="A golden path winding across a floating island with a red dragon"
+                  loading="lazy"
+                /><span>02 <strong>A small step</strong></span>
+              </button>
+              <button
+                class="mission-island island-start"
+                type="button"
+                data-island="0"
+                aria-pressed="false"
+                aria-describedby="mission-detail"
+              >
+                <img
+                  src="images/kuddos/mission-island-0.webp"
+                  width="710"
+                  height="595"
+                  alt="A sleeping dragon and lantern-lit steps on the first mission island"
+                  loading="lazy"
+                /><span>01 <strong>Your beginning</strong></span>
+              </button>
+              <span class="map-preview-caption"
+                >MISSION MAP PREVIEW · TAP AN ISLAND</span
+              >
+            </div>
+          </div>
+          <div class="section-copy reveal">
+            <p class="eyebrow">04 / MISSIONS THAT MOVE WITH YOU</p>
+            <h2 id="missions-title">
+              A small step today.<br /><em>A whole new island tomorrow.</em>
+            </h2>
+            <p>
+              Turn caring for yourself into a little adventure. Choose what you
+              want to work on, take on daily tasks, and watch your mission
+              unfold across a world of magical islands.
+            </p>
+            <div class="mission-features">
+              <div>
+                <span>01</span>
+                <h3>Choose your direction</h3>
                 <p>
-                  Go gently.<br /><strong>You’re still moving forward.</strong>
+                  Start with what matters to you: focus, stress, sleep, or
+                  another part of your everyday wellbeing.
                 </p>
               </div>
-              <span class="scene-caption">YOUR JOURNEY. YOUR PACE.</span>
+              <div>
+                <span>02</span>
+                <h3>Take it one task at a time</h3>
+                <p>
+                  Give yourself something doable today. Build your progress
+                  through small actions and daily missions.
+                </p>
+              </div>
+              <div>
+                <span>03</span>
+                <h3>See how far you’ve come</h3>
+                <p>
+                  Complete tasks, earn Kudos, and unlock your next island. Your
+                  progress becomes a world you can explore.
+                </p>
+              </div>
             </div>
+            <div class="mission-detail" id="mission-detail" aria-live="polite">
+              <span class="tiny-star" aria-hidden="true">✦</span>
+              <div>
+                <strong>One small step, a little more progress.</strong>
+                <p>
+                  A daily task gives you a place to begin. Come back and keep
+                  your journey moving.
+                </p>
+              </div>
+            </div>
+            <a class="text-link" href="#download"
+              >Start your first mission <span aria-hidden="true">↗</span></a
+            >
           </div>
         </div>
       </section>

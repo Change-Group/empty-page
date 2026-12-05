@@ -1,31 +1,6 @@
 (() => {
   "use strict";
 
-  const menuButton = document.querySelector(".menu-toggle");
-  const menu = document.querySelector("#nav-links");
-  const closeMenu = () => {
-    menu.classList.remove("is-open");
-    menuButton.setAttribute("aria-expanded", "false");
-  };
-  menuButton.addEventListener("click", () => {
-    const open = menuButton.getAttribute("aria-expanded") !== "true";
-    menuButton.setAttribute("aria-expanded", String(open));
-    menu.classList.toggle("is-open", open);
-  });
-  menu
-    .querySelectorAll("a")
-    .forEach((link) => link.addEventListener("click", closeMenu));
-  document.addEventListener("click", (event) => {
-    if (!event.target.closest(".nav")) closeMenu();
-  });
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && menu.classList.contains("is-open")) {
-      closeMenu();
-      menuButton.focus();
-    }
-  });
-  window.matchMedia("(min-width: 721px)").addEventListener("change", closeMenu);
-
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const motionButton = document.querySelector(".motion-toggle");
   let paused = reducedMotion.matches;
@@ -38,6 +13,22 @@
         : wizard.dataset.still;
     if (wizard.getAttribute("src") !== desired) wizard.src = desired;
   };
+  const motionVideos = [...document.querySelectorAll("[data-motion-video]")];
+  const visibleVideos = new Set();
+  const syncVideos = () => {
+    motionVideos.forEach((video) => {
+      const shouldPlay =
+        !paused && !document.hidden && visibleVideos.has(video);
+      if (shouldPlay) {
+        if (!video.getAttribute("src")) video.src = video.dataset.motionVideo;
+        video.play().catch(() => {
+          /* The poster remains available if autoplay is unavailable. */
+        });
+      } else {
+        video.pause();
+      }
+    });
+  };
   const syncMotion = () => {
     document.documentElement.classList.toggle("motion-paused", paused);
     motionButton.setAttribute("aria-pressed", String(paused));
@@ -45,6 +36,7 @@
       ? "Play animations ▷"
       : "Pause animations Ⅱ";
     syncWizard();
+    syncVideos();
   };
   motionButton.addEventListener("click", () => {
     paused = !paused;
@@ -54,7 +46,10 @@
     paused = event.matches;
     syncMotion();
   });
-  document.addEventListener("visibilitychange", syncWizard);
+  document.addEventListener("visibilitychange", () => {
+    syncWizard();
+    syncVideos();
+  });
   syncMotion();
   if ("IntersectionObserver" in window) {
     const wizardObserver = new IntersectionObserver(
@@ -65,6 +60,22 @@
       { rootMargin: "100px" },
     );
     wizardObserver.observe(wizard);
+    const videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) visibleVideos.add(entry.target);
+          else visibleVideos.delete(entry.target);
+        });
+        syncVideos();
+      },
+      { rootMargin: "100px" },
+    );
+    motionVideos.forEach((video) => {
+      videoObserver.observe(video);
+      video.addEventListener("error", () => {
+        video.hidden = true;
+      });
+    });
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -83,6 +94,46 @@
       }
     });
   }
+
+  const partnerTabs = [...document.querySelectorAll("[data-partner-tab]")];
+  partnerTabs.forEach((button) =>
+    button.addEventListener("click", () => {
+      partnerTabs.forEach((tab) => {
+        const selected = tab === button;
+        tab.classList.toggle("is-active", selected);
+        tab.setAttribute("aria-pressed", String(selected));
+        document.getElementById(tab.getAttribute("aria-controls")).hidden =
+          !selected;
+      });
+    }),
+  );
+
+  const islandCopy = [
+    [
+      "Every adventure starts somewhere.",
+      "Choose what matters to you and begin your mission with one manageable task.",
+    ],
+    [
+      "One small step, a little more progress.",
+      "A daily task gives you a place to begin. Come back and keep your journey moving.",
+    ],
+    [
+      "There’s more of your world to discover.",
+      "Complete tasks and unlock new islands as your mission grows. Keep the little wins coming.",
+    ],
+  ];
+  const islands = [...document.querySelectorAll("[data-island]")];
+  islands.forEach((button) =>
+    button.addEventListener("click", () => {
+      islands.forEach((island) => {
+        island.classList.toggle("is-active", island === button);
+        island.setAttribute("aria-pressed", String(island === button));
+      });
+      const [title, body] = islandCopy[Number(button.dataset.island)];
+      document.querySelector(".mission-detail strong").textContent = title;
+      document.querySelector(".mission-detail p").textContent = body;
+    }),
+  );
 
   const filters = document.querySelectorAll("[data-filter]");
   const cards = [...document.querySelectorAll("[data-category]")];
@@ -182,5 +233,4 @@
       step(event.key === "ArrowLeft" ? -1 : 1);
     }
   });
-  document.querySelector("#year").textContent = new Date().getFullYear();
 })();

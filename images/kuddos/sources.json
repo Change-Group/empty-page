@@ -14,5 +14,13 @@
   "images/kuddos/journal-book.webp": "actx_react/src/assets/images/personalJournal/cover-front-trimmed.webp",
   "images/kuddos/candles.webp": "actx_react/src/assets/images/lastWatch/candelabra.webp",
   "images/kuddos/app-icon.webp": "actx_react/ios/ActX_App/Images.xcassets/AppIcon.appiconset/app_icon_1024.png",
-  "images/kuddos/wizard-still.webp": "First frame of wizard_idle_animated.avif, exported for reduced-motion and offscreen states."
+  "images/kuddos/wizard-still.webp": "First frame of wizard_idle_animated.avif, exported for reduced-motion and offscreen states.",
+  "images/kuddos/mission-island-0.webp": "actx_react/src/assets/images/colored/0.webp",
+  "images/kuddos/mission-island-1.webp": "actx_react/src/assets/images/colored/1.webp",
+  "images/kuddos/mission-island-2.webp": "actx_react/src/assets/images/colored/2.webp",
+  "images/kuddos/mission-ocean.webp": "actx_react/src/assets/images/mission-diorama/magical-ocean-v3-still.webp",
+  "images/kuddos/mission-ocean.mp4": "actx_react/src/assets/images/mission-diorama/magical-ocean-v3-background.mp4",
+  "images/kuddos/partner-room.webp": "actx_react/src/assets/images/chatBackgrounds/common_room_fire.webp",
+  "images/kuddos/task-scroll.webp": "actx_react/src/assets/images/partnerWizardActions/task-scroll.webp",
+  "images/kuddos/letter.webp": "actx_react/src/assets/images/chatSeals/gold/letter.webp"
 }
