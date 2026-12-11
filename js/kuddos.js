@@ -219,7 +219,7 @@
     image.alt = t(screenshot.alt);
     document.querySelector("#preview-title").textContent = t(screenshot.title);
     document.querySelector("#preview-count").textContent =
-      `${current + 1} / ${screenshots.length}`;
+      `${current + 1} ${t("of")} ${screenshots.length}`;
   };
   const step = (direction) => {
     current = (current + direction + screenshots.length) % screenshots.length;

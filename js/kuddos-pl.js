@@ -27,4 +27,5 @@ window.KuddosPolish = {
   "Find your kind of calm": "Znajdź swój sposób na spokój",
   "Forest Walk, Last Watch, Mystic Chain and Calm Drawing":
     "Spacer po lesie, nocne czuwanie, mistyczny łańcuch i spokojne rysowanie",
+  of: "z",
 };

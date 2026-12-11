@@ -158,9 +158,6 @@ summary:focus-visible {
 .brand img {
   border-radius: 11px;
 }
-.brand-dot {
-  color: var(--gold-mid);
-}
 .nav-links {
   display: flex;
   align-items: center;
@@ -215,26 +212,12 @@ summary:focus-visible {
   color: var(--gold);
   margin-bottom: 24px;
 }
-.tiny-star {
-  font-size: 19px;
-  margin-right: 8px;
-}
 .hero {
   position: relative;
   overflow: hidden;
   background:
     radial-gradient(ellipse at 75% 45%, #20274c70, transparent 58%),
     var(--night);
-}
-.hero-atmosphere {
-  position: absolute;
-  inset: 0 0 0 42%;
-  background:
-    linear-gradient(90deg, var(--night), transparent 40%),
-    linear-gradient(0deg, var(--night), transparent 60%),
-    url("../images/kuddos/grove.webp") center 53% / cover;
-  opacity: 0.38;
-  pointer-events: none;
 }
 .hero-grid {
   position: relative;
@@ -348,23 +331,6 @@ summary:focus-visible {
   filter: brightness(0.7);
   z-index: 1;
 }
-.orbit {
-  position: absolute;
-  border: 1px solid #d6bd7b25;
-  border-radius: 50%;
-  width: 570px;
-  height: 570px;
-  top: -10px;
-  left: -15px;
-  transform: rotate(-25deg) scaleY(0.8);
-}
-.orbit-two {
-  width: 650px;
-  height: 650px;
-  top: -50px;
-  left: -55px;
-  transform: rotate(25deg) scaleY(0.72);
-}
 .floating-note {
   position: absolute;
   left: 10%;
@@ -382,10 +348,6 @@ summary:focus-visible {
   transform: rotate(-4deg);
   font-family: var(--serif);
   font-size: 19px;
-}
-.floating-note > span {
-  font-size: 32px;
-  color: #a9853f;
 }
 .floating-note small {
   display: block;
@@ -428,58 +390,6 @@ summary:focus-visible {
 .motion-toggle span {
   margin-left: 10px;
 }
-.motes {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-.motes i {
-  position: absolute;
-  width: 3px;
-  height: 3px;
-  background: var(--gold);
-  box-shadow: 0 0 9px 3px #e7cf9850;
-  border-radius: 50%;
-  animation: twinkle 5s ease-in-out infinite;
-}
-.motes i:nth-child(1) {
-  left: 7%;
-  top: 24%;
-}
-.motes i:nth-child(2) {
-  left: 54%;
-  top: 17%;
-  animation-delay: -2s;
-}
-.motes i:nth-child(3) {
-  left: 48%;
-  top: 76%;
-  animation-delay: -4s;
-}
-.motes i:nth-child(4) {
-  left: 93%;
-  top: 40%;
-  animation-delay: -1s;
-}
-.motes i:nth-child(5) {
-  left: 87%;
-  top: 13%;
-  animation-delay: -3s;
-}
-.motes i:nth-child(6) {
-  left: 60%;
-  top: 92%;
-  animation-delay: -2s;
-}
-.motes i:nth-child(7) {
-  left: 27%;
-  top: 90%;
-  animation-delay: -3s;
-}
-.motes i:nth-child(8) {
-  left: 81%;
-  top: 78%;
-}
 .promise-strip {
   background: #10172d;
   border-block: 1px solid var(--line);
@@ -492,10 +402,6 @@ summary:focus-visible {
   gap: 20px;
   color: #ded6c6;
   font: 20px var(--serif);
-}
-.strip-star {
-  color: var(--gold-mid);
-  font-size: 16px;
 }
 .section-light {
   background: var(--cream);
@@ -569,10 +475,6 @@ summary:focus-visible {
 .connection-note strong {
   color: var(--ink);
   font-weight: 600;
-}
-.note-mark {
-  font-size: 30px;
-  color: var(--gold-deep);
 }
 .visual-footnote {
   position: absolute;
@@ -1158,17 +1060,6 @@ summary:focus-visible {
     transform: rotate(-7deg) translateY(10px);
   }
 }
-@keyframes twinkle {
-  0%,
-  100% {
-    opacity: 0.15;
-    transform: translateY(0);
-  }
-  50% {
-    opacity: 0.8;
-    transform: translateY(-15px);
-  }
-}
 @media (min-width: 1500px) {
   .hero-grid {
     min-height: 790px;
@@ -1462,16 +1353,6 @@ summary:focus-visible {
     right: -2%;
     top: 70px;
   }
-  .orbit {
-    width: 470px;
-    height: 470px;
-    left: 0;
-  }
-  .orbit-two {
-    width: 510px;
-    height: 510px;
-    left: -20px;
-  }
   .floating-note {
     left: 15%;
     bottom: 1px;
@@ -1482,10 +1363,6 @@ summary:focus-visible {
     bottom: -31px;
     left: 22%;
     font-size: 9px;
-  }
-  .hero-atmosphere {
-    inset: 30% 0 0;
-    opacity: 0.35;
   }
   .hero-bottom {
     padding-bottom: 20px;
@@ -1501,9 +1378,6 @@ summary:focus-visible {
     justify-content: center;
   }
   .promise-strip .shell > span:last-child {
-    display: none;
-  }
-  .promise-strip .strip-star:nth-last-child(2) {
     display: none;
   }
   .community,
@@ -2178,10 +2052,6 @@ summary:focus-visible {
   margin-top: 30px;
   min-height: 135px;
 }
-.mission-detail .tiny-star {
-  color: var(--gold);
-  margin: 1px 0 0;
-}
 .mission-detail strong {
   color: var(--gold);
   font: 21px var(--serif);
@@ -2426,14 +2296,6 @@ summary:focus-visible {
   background: #10172b;
   color: var(--gold);
   font-size: 28px;
-}
-.island-rune {
-  display: block;
-  margin: 0 auto 18px;
-  color: #d7bcff;
-  font-size: 64px;
-  line-height: 1;
-  text-shadow: 0 0 24px #a37beb;
 }
 .island-dialog .eyebrow {
   color: var(--gold);
