@@ -333,3 +333,19 @@ html[lang="pl"] .page-hero h1 {
 html[lang="pl"] .contact-card h2 {
   font-size: clamp(32px, 3.8vw, 48px);
 }
+
+.legal-section h4 {
+  font-size: 1.25rem;
+  margin: 1.5rem 0 .75rem;
+  scroll-margin-top: 115px;
+}
+.legal-section li {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  margin-bottom: .65rem;
+}
+.legal-section #private-contact:target {
+  border-left: 4px solid #a9853f;
+  padding-left: .75rem;
+}
+.page-date a { color: inherit; text-decoration: underline; }

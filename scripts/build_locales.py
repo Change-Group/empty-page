@@ -98,7 +98,12 @@ def main():
         source = ROOT / 'en' / route / 'index.html'
         english = BeautifulSoup(source.read_text(), 'html.parser')
         set_metadata(english, route, 'en')
-        polish = build_polish(english, route)
+        if route in ('terms/', 'privacy/'):
+            # Both versions come directly from the published bilingual admin content.
+            polish = BeautifulSoup((ROOT / 'pl' / route / 'index.html').read_text(), 'html.parser')
+            set_metadata(polish, route, 'pl')
+        else:
+            polish = build_polish(english, route)
         outputs[source] = str(english) + '\n'
         outputs[ROOT / 'pl' / route / 'index.html'] = str(polish) + '\n'
         # Existing root URLs always enter Polish. The complete Polish HTML also works
